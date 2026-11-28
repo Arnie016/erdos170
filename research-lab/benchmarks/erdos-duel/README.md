@@ -24,6 +24,32 @@ The [eight-event record](match.json) preserves the argument each desk submitted 
 
 Compute exposed a sharper question for the ruler. Across 1,657,494,000 legal edits the observed optimum missed exactly the radius plus five distances for every radius 2 through 32. A two-junction construction attains that count for all larger radii too. A separate lower bound puts the best achievable deficit within 13 of the construction, giving a limit of one for the minimum deficit divided by the radius. The frozen match score predates this follow-up. [Quantitative theorem](../../problems/erdos-170/runs/2026-11-28-exterior-repair/DEFICIT-BOUNDS.md) · [Full search and held-out predictions](../../problems/erdos-170/runs/2026-11-28-exterior-repair/gpu/README.md)
 
+![Exact minimum missing distances by radius. The shaded band shows the proved bounds. Diamonds mark the eight held-out radii.](https://huggingface.co/datasets/Wildstash/erdos-proof-duel/resolve/482704c59cd0e7689fd844d2afbc4ba3a0baf213/media/ruler-deficit.png)
+
+## Architecture
+
+| Part | How it works | What you can inspect |
+| --- | --- | --- |
+| Research desks | Each starts from a frozen problem and baseline, submits an argument, receives a referee challenge, and responds with evidence. | [Brief and point values](PROJECT_BRIEF.md) |
+| Referee and replay | The referee records a decision with evidence links. The scorer reads the ordered events and calculates both scores at each stage. | [Eight original events](match.json) · [Scorer](scoreboard.py) |
+| Post-match ruler search | The Metal kernels start from a sequence of gaps. A separate CPU program builds the coordinates directly. Both search every legal edit and recheck each winning witness using actual mark pairs. | [Kernels, portable C++ and reproduction commands](../../problems/erdos-170/runs/2026-11-28-exterior-repair/gpu/README.md#reproduce) |
+| Public data | One table holds the 32 exact radius results. A second records both running scores after each of the eight events. | [Dataset, column guide and pinned scientific source](https://huggingface.co/datasets/Wildstash/erdos-proof-duel) |
+
+### Load the published tables
+
+With the Hugging Face `datasets` package installed, this recipe fetches the reviewed snapshot. The scoring replay below runs with the Python standard library.
+
+```python
+from datasets import load_dataset
+
+repo = "Wildstash/erdos-proof-duel"
+rev = "482704c59cd0e7689fd844d2afbc4ba3a0baf213"
+rulers = load_dataset(repo, "rulers", revision=rev, split="test")
+events = load_dataset(repo, "referee", revision=rev, split="test")
+assert len(rulers) == 32 and sum(rulers["fresh_triples"]) == 1_657_494_000
+assert (events[-1]["group_points"], events[-1]["ruler_points"]) == (13, 12)
+```
+
 ## Replay and verify
 
 From this directory, use Python 3.10 or newer. The recorded checks used Python 3.14.8.

@@ -18,7 +18,15 @@
 
 > **No headline Erdős solution is claimed.** A finite certificate, an ordinary proof and a Lean-checked theorem are different evidence. CI verifies submitted content; it does not create mathematical discoveries.
 
-The November 28 proof duel produced a graphical group-cover formula and a stability theorem for a canonical sparse ruler. The replay records two agents’ attempts and the referee’s scoring. [Open the match](research-lab/benchmarks/erdos-duel/README.md) · [Read the ruler theorem](research-lab/problems/erdos-170/runs/2026-11-28-exterior-repair/DEFICIT-BOUNDS.md)
+## Reproduce the Erdős proof duel
+
+Two agents tackled problems they had studied before. The group desk won **13–12** by formalizing its full binary graph theorem in Lean. The ruler desk later found a two-mark deletion and one-mark insertion that misses exactly $r+5$ distances for every $r\ge2$. It is optimal in the published search through radius 32. [Read the proofs and replay the referee’s decisions](research-lab/benchmarks/erdos-duel/README.md) · [Inspect the ruler bounds](research-lab/problems/erdos-170/runs/2026-11-28-exterior-repair/DEFICIT-BOUNDS.md)
+
+The public dataset contains **32 ruler optima** and **8 referee events**. To reproduce the score from this checkout, run the command below. The benchmark guide shows how the two desks, referee, GPU search and independent CPU checker fit together. [Browse the data on Hugging Face](https://huggingface.co/datasets/Wildstash/erdos-proof-duel) · [Architecture and reproduction recipe](research-lab/benchmarks/erdos-duel/README.md#architecture)
+
+```sh
+python3 -B research-lab/benchmarks/erdos-duel/scoreboard.py --check-evidence --check-html
+```
 
 ## Read the lab in one minute
 
