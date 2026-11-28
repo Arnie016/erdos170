@@ -26,6 +26,8 @@ Compute exposed a sharper question for the ruler. Across 1,657,494,000 legal edi
 
 ![Exact minimum missing distances by radius. The shaded band shows the proved bounds. Diamonds mark the eight held-out radii.](https://huggingface.co/datasets/Wildstash/erdos-proof-duel/resolve/482704c59cd0e7689fd844d2afbc4ba3a0baf213/media/ruler-deficit.png)
 
+A second construction deletes the mark $r$ and the first junction, then inserts $5r+3$. Its missing distances form one arithmetic progression and four singletons, exactly $r+6$ for every $r\ge5$. This gives a concrete competitor only one distance behind the two-junction construction. [Proof, checker and recipe](../../problems/erdos-170/runs/2026-11-28-cap-junction/PROOF.md)
+
 ## Architecture
 
 | Part | How it works | What you can inspect |

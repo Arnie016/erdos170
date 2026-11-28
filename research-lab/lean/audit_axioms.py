@@ -6,7 +6,7 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parent
-MODULES = ("Certificates", "OneNewMark", "ExteriorRepair", "GraphCovers", "DeficitBounds")
+MODULES = ("Certificates", "OneNewMark", "ExteriorRepair", "GraphCovers", "DeficitBounds", "CapJunction")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 REQUIRED = {
     "OpenMath.cliqueA_checked",
@@ -17,6 +17,7 @@ REQUIRED = {
     "OpenMath.SparseRuler.left_ap_distance_gt_of_stepB_dvd",
     "OpenMath.SparseRuler.right_ap_distance_gt_of_stepA_dvd",
     "OpenMath.SparseRuler.normalized_deficit_error_eventually_lt",
+    "CapJunction.hole_not_integer_difference",
 }
 REPORT = re.compile(r"^'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)$")
 
