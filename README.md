@@ -28,6 +28,8 @@ The public dataset contains **32 ruler optima** and **8 referee events**. To rep
 python3 -B research-lab/benchmarks/erdos-duel/scoreboard.py --check-evidence --check-html
 ```
 
+**Latest ruler result.** Deleting one cap mark and one junction and inserting $5r+3$ misses exactly $r+6$ distances at every radius $r\ge5$. The proof identifies each missing distance. The question now is whether any edit of this type can do better. [Read the proof or run its checker](research-lab/problems/erdos-170/runs/2026-11-28-cap-junction/PROOF.md)
+
 ## Read the lab in one minute
 
 **New here?** Open a problem page for its plain-language question, existing results and one next test.

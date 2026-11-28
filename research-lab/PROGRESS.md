@@ -12,6 +12,7 @@ Mathematical entries below are existing registered studies, not newly rediscover
 | 2026-11-28 | [erdos-170](problems/erdos-170/README.md) | [Two-junction edit misses exactly r+5 distances](problems/erdos-170/runs/2026-11-28-exterior-repair/gpu/JUNCTION-EDIT.md) | ANALYTICAL_PROOF |
 | 2026-11-28 | [erdos-170](problems/erdos-170/README.md) | [Exact repair minima at 32 radii and eight held-out predictions](problems/erdos-170/runs/2026-11-28-exterior-repair/gpu/README.md) | EXACT_FINITE_CERTIFICATE |
 | 2026-11-28 | [erdos-170](problems/erdos-170/README.md) | [The best repair deficit divided by r tends to one](problems/erdos-170/runs/2026-11-28-exterior-repair/DEFICIT-BOUNDS.md) | ANALYTICAL_PROOF |
+| 2026-11-28 | [erdos-170](problems/erdos-170/README.md) | [An explicit cap–junction edit misses exactly r+6 distances](problems/erdos-170/runs/2026-11-28-cap-junction/PROOF.md) | ANALYTICAL_PROOF |
 | 2026-11-28 | [erdos-170](problems/erdos-170/README.md) | [Prior baseline for a strict middle and exterior deletion](problems/erdos-170/runs/2026-11-28-mixed-repair/PROOF.md) | ANALYTICAL_PROOF |
 | 2026-11-28 | [erdos-117](problems/erdos-117/README.md) | [Exact graphical clique and cover numbers over finite fields](problems/erdos-117/runs/2026-11-28-graph-covers/PROOF.md) | ANALYTICAL_PROOF |
 | 2026-11-28 | [erdos-117](problems/erdos-117/README.md) | [Binary graph covers equal the number of dominating supports](problems/erdos-117/runs/2026-11-28-graph-covers/REPLAY.md) | ANALYTICAL_PROOF |

@@ -10,6 +10,8 @@ For sparse rulers, the pin checks a generic one-mark counting obstruction, the s
 
 Run `lake build --wfail` and then `python3 -B audit_axioms.py` in this directory. The audit checks the pinned version, the frozen mixed statement, each printed dependency and the presence of named target theorems.
 
+For the cap–junction construction, Lean proves that no pair of encoded marks represents any listed hole, including the normalization of its actual doubled integer difference. An exact integer-set checker proves that all remaining distances are represented. [Lean declarations](OpenMath/CapJunction.lean) · [Construction and proof](../problems/erdos-170/runs/2026-11-28-cap-junction/PROOF.md)
+
 ## Initial October witnesses
 
 The initial 12 declarations are **LEAN_VERIFIED_AT_COMMIT e4c0bc8ac647538f5dd22c84613b6745446f7bfe**, via [GitHub Actions run 37905339322](https://github.com/Arnie016/erdos170/actions/runs/37905339322).

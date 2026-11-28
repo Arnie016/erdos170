@@ -22,6 +22,7 @@ The current stability theorem concerns a fixed-length two-deletion, one-insertio
 | 2026-11-28 | Two-junction edit misses exactly r+5 distances | ANALYTICAL_PROOF | [Proof](runs/2026-11-28-exterior-repair/gpu/JUNCTION-EDIT.md) · [Code 1](runs/2026-11-28-exterior-repair/gpu/check_template.py) |
 | 2026-11-28 | Exact repair minima at 32 radii and eight held-out predictions | EXACT_FINITE_CERTIFICATE | [Proof](runs/2026-11-28-exterior-repair/gpu/README.md) · [Code 1](runs/2026-11-28-exterior-repair/gpu/RepairGPU.swift) · [Code 2](runs/2026-11-28-exterior-repair/gpu/repair.metal) · [Code 3](runs/2026-11-28-exterior-repair/gpu/verify_cpu.cpp) · [Code 4](runs/2026-11-28-exterior-repair/gpu/check_results.py) |
 | 2026-11-28 | The best repair deficit divided by r tends to one | ANALYTICAL_PROOF | [Proof](runs/2026-11-28-exterior-repair/DEFICIT-BOUNDS.md) · [Code 1](../../lean/OpenMath/ExteriorRepair.lean) · [Code 2](../../lean/OpenMath/DeficitBounds.lean) |
+| 2026-11-28 | An explicit cap–junction edit misses exactly r+6 distances | ANALYTICAL_PROOF | [Proof](runs/2026-11-28-cap-junction/PROOF.md) · [Code 1](runs/2026-11-28-cap-junction/cap_junction.cpp) · [Code 2](runs/2026-11-28-cap-junction/check_witness.py) · [Code 3](../../lean/OpenMath/CapJunction.lean) |
 | 2026-11-28 | Prior baseline for a strict middle and exterior deletion | ANALYTICAL_PROOF | [Proof](runs/2026-11-28-mixed-repair/PROOF.md) · [Code 1](runs/2026-11-28-mixed-repair/verify_edges.py) · [Code 2](runs/2026-11-28-mixed-repair/verify_mixed.py) · [Code 3](../../lean/OpenMath/OneNewMark.lean) |
 
 <details>
@@ -55,6 +56,13 @@ For every r ≥ 2, the minimum number of missing distances in the full edit doma
 Formalization: **UNFORMALIZED**. Literature: **PRIORITY_UNCHECKED**.
 Recorded computational reproduction: [run](https://github.com/Arnie016/erdos170/actions/runs/46112990968) at `a54a4b5ce6061f2c9375bd33641f4f7ae4284a21`. This is historical evidence, not a claim about today's CI.
 
+### An explicit cap–junction edit misses exactly r+6 distances
+
+For every r ≥ 5, delete r and the left junction L and insert 5r+3. The missing distances form one arithmetic progression and four singleton distances. Exact integer-set equality proves completeness of the list. Lean checks that none of the listed distances can be measured using the doubled mark coordinates. The optimality of this edit within its class is open.
+
+Formalization: **UNFORMALIZED**. Literature: **PRIORITY_UNCHECKED**.
+Recorded computational reproduction: [run](https://github.com/Arnie016/erdos170/actions/runs/46161843730) at `4398a047b56581fe4a870601020bf8ed104f14e3`. This is historical evidence, not a claim about today's CI.
+
 ### Prior baseline for a strict middle and exterior deletion
 
 Deleting one strict middle mark and one exterior mark and adding one fresh integer cannot keep full distance coverage in W(r,2r). This result and its collision table were available before the duel and earned zero match points.
@@ -66,9 +74,9 @@ Recorded computational reproduction: [run](https://github.com/Arnie016/erdos170/
 
 ## Next bounded question
 
-Does every legal two-delete, one-insert edit of the canonical ruler miss at least r+5 distances for every r ≥ 2?
+Does every cap–junction edit miss at least r+6 distances for r ≥ 5? The explicit construction attains r+6. The sharp all-pairs lower bound r+5 remains open.
 
-**Discriminating test:** Find one r ≥ 33 and an explicit permitted edit missing at most r+4 distances. The two-junction construction gives the matching upper bound for every r ≥ 2.
+**Discriminating test:** Exhibit a radius r ≥ 5 and a legal deletion of one cap mark and one junction followed by a fresh insertion missing at most r+5 distances.
 
 ## Navigate
 
