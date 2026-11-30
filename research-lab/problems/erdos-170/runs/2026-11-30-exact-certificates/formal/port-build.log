@@ -1,0 +1,11 @@
+✔ [2345/2355] Built SparseRulers.FiniteProb (2.2s)
+✔ [2346/2355] Built SparseRulers.CarryFolding (4.0s)
+✔ [2347/2355] Built SparseRulers.Weights (11s)
+✔ [2348/2355] Built SparseRulers.HyperplaneCover (14s)
+✔ [2349/2355] Built SparseRulers.FoldingAndPatching (11s)
+✔ [2350/2355] Built SparseRulers.ParabolaSampling (5.2s)
+✔ [2351/2355] Built SparseRulers.Patching (8.3s)
+✔ [2352/2355] Built SparseRulers.SamplingMain (10s)
+✔ [2353/2355] Built SparseRulers.Main (6.7s)
+✔ [2354/2355] Built SparseRulers (1.6s)
+Build completed successfully (2355 jobs).

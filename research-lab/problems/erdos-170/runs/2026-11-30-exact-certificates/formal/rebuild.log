@@ -1,0 +1,13 @@
+Lake version 5.0.0-src+68218e8 (Lean version 4.31.0)
+✔ [2345/2355] Built SparseRulers.FiniteProb (1.8s)
+✔ [2346/2355] Built SparseRulers.CarryFolding (4.5s)
+✔ [2347/2355] Built SparseRulers.Weights (9.2s)
+✔ [2348/2355] Built SparseRulers.HyperplaneCover (11s)
+✔ [2349/2355] Built SparseRulers.FoldingAndPatching (8.7s)
+✔ [2350/2355] Built SparseRulers.ParabolaSampling (4.9s)
+✔ [2351/2355] Built SparseRulers.Patching (7.7s)
+✔ [2352/2355] Built SparseRulers.SamplingMain (9.6s)
+✔ [2353/2355] Built SparseRulers.Main (5.7s)
+✔ [2354/2355] Built SparseRulers (1.2s)
+Build completed successfully (2355 jobs).
+'SparseRulers.restricted_rulers_1459_500' depends on axioms: [propext, Classical.choice, Quot.sound]
