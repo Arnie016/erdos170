@@ -131,3 +131,29 @@ jobs:
             research-lab/problems/erdos-170/runs/2026-11-28-mixed-repair
             research-lab/problems/erdos-170/runs/2026-11-28-cap-junction
           if-no-files-found: error
+  erdos170-parabola:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: research-lab/problems/erdos-170/runs/2026-11-30-exact-certificates/formal
+          auto-config: false
+          build: true
+          build-args: '--wfail'
+          test: false
+          use-mathlib-cache: true
+      - name: Audit axioms of the 1459/500 theorem
+        working-directory: research-lab/problems/erdos-170/runs/2026-11-30-exact-certificates/formal
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean CheckAxioms.lean | tee "$RUNNER_TEMP/erdos170-axioms.log"
+          grep -Fx "'SparseRulers.restricted_rulers_1459_500' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/erdos170-axioms.log"
+      - name: Check exact LP constraints and midpoint support
+        shell: bash
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libisl-dev
+          bash research-lab/problems/erdos-170/runs/2026-11-30-exact-certificates/replay.sh

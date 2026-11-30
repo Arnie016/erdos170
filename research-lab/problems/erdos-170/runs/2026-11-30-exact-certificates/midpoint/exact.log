@@ -1,0 +1,21 @@
+0.27
+post family inside positive length domain PASS
+post families disjoint PASS
+post family inside positive length domain PASS
+post families disjoint PASS
+post family inside positive length domain PASS
+post families disjoint PASS
+repair family inside positive length domain PASS
+repair families disjoint PASS
+repair family inside positive length domain PASS
+repair families disjoint PASS
+repair family inside positive length domain PASS
+repair families disjoint PASS
+repair family inside positive length domain PASS
+repair families disjoint PASS
+no unpredicted holes phase 0 PASS
+no erroneously predicted holes phase 0 PASS
+no unpredicted holes phase 1 PASS
+no erroneously predicted holes phase 1 PASS
+no unpredicted holes phase 2 PASS
+no erroneously predicted holes phase 2 PASS

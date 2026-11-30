@@ -8,6 +8,8 @@ Mathematical entries below are existing registered studies, not newly rediscover
 
 | Date | Problem | Contribution | Validity |
 |---|---|---|---|
+| 2026-11-30 | [erdos-170](problems/erdos-170/README.md) | [An explicit midpoint–outer edit misses exactly 3r+1 distances](problems/erdos-170/runs/2026-11-30-exact-certificates/midpoint/PROOF.md) | ANALYTICAL_PROOF |
+| 2026-11-30 | [erdos-170](problems/erdos-170/README.md) | [Squared asymptotic upper bound 1459/500 = 2.918](problems/erdos-170/runs/2026-11-30-exact-certificates/README.md) | ANALYTICAL_PROOF |
 | 2026-11-28 | [erdos-170](problems/erdos-170/README.md) | [No perfect two-delete, one-insert repair](problems/erdos-170/runs/2026-11-28-exterior-repair/PROOF.md) | ANALYTICAL_PROOF |
 | 2026-11-28 | [erdos-170](problems/erdos-170/README.md) | [Two-junction edit misses exactly r+5 distances](problems/erdos-170/runs/2026-11-28-exterior-repair/gpu/JUNCTION-EDIT.md) | ANALYTICAL_PROOF |
 | 2026-11-28 | [erdos-170](problems/erdos-170/README.md) | [Exact repair minima at 32 radii and eight held-out predictions](problems/erdos-170/runs/2026-11-28-exterior-repair/gpu/README.md) | EXACT_FINITE_CERTIFICATE |

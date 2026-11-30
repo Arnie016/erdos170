@@ -1,0 +1,5 @@
+Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+'SparseRulers.restricted_rulers_1459_500' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2351/2355] Built SparseRulers.ParabolaSampling (3.6s)
+✔ [2352/2355] Built SparseRulers.SamplingMain (7.5s)
+Build completed successfully (2355 jobs).

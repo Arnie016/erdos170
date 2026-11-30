@@ -1,0 +1,2 @@
+'Lp480.all_good' depends on axioms: [propext, Quot.sound]
+'Lp480.endpoints' depends on axioms: [propext]
