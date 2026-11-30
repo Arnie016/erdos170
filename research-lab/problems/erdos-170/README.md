@@ -12,12 +12,14 @@ For a ruler on {0,...,N}, every distance 1,...,N must occur as a difference of t
 
 ## Read this first
 
-The current stability theorem concerns a fixed-length two-deletion, one-insertion edit on the canonical Wichmann family. The unrestricted sparse-ruler asymptotic optimum is a different question.
+The unrestricted squared asymptotic optimum is at most 1459/500 by the Lean theorem below. Its exact value remains open. The Wichmann conclusions are separate fixed-family stability results.
 
 ## Results and evidence
 
 | Date | Result | Validity | Proof and code |
 |---|---|---|---|
+| 2026-11-30 | An explicit midpoint–outer edit misses exactly 3r+1 distances | ANALYTICAL_PROOF | [Proof](runs/2026-11-30-exact-certificates/midpoint/PROOF.md) · [Code 1](runs/2026-11-30-exact-certificates/midpoint/exact.cpp) |
+| 2026-11-30 | Squared asymptotic upper bound 1459/500 = 2.918 | ANALYTICAL_PROOF | [Proof](runs/2026-11-30-exact-certificates/README.md) · [Code 1](runs/2026-11-30-exact-certificates/formal/SparseRulers/Main.lean) · [Code 2](runs/2026-11-30-exact-certificates/formal/CheckAxioms.lean) · [Code 3](runs/2026-11-30-exact-certificates/lp/Lp480.lean) |
 | 2026-11-28 | No perfect two-delete, one-insert repair | ANALYTICAL_PROOF | [Proof](runs/2026-11-28-exterior-repair/PROOF.md) · [Code 1](runs/2026-11-28-exterior-repair/check_repair.py) · [Code 2](../../benchmarks/erdos-duel/referee/check_ruler.py) · [Code 3](../../lean/OpenMath/ExteriorRepair.lean) |
 | 2026-11-28 | Two-junction edit misses exactly r+5 distances | ANALYTICAL_PROOF | [Proof](runs/2026-11-28-exterior-repair/gpu/JUNCTION-EDIT.md) · [Code 1](runs/2026-11-28-exterior-repair/gpu/check_template.py) |
 | 2026-11-28 | Exact repair minima at 32 radii and eight held-out predictions | EXACT_FINITE_CERTIFICATE | [Proof](runs/2026-11-28-exterior-repair/gpu/README.md) · [Code 1](runs/2026-11-28-exterior-repair/gpu/RepairGPU.swift) · [Code 2](runs/2026-11-28-exterior-repair/gpu/repair.metal) · [Code 3](runs/2026-11-28-exterior-repair/gpu/verify_cpu.cpp) · [Code 4](runs/2026-11-28-exterior-repair/gpu/check_results.py) |
@@ -27,6 +29,22 @@ The current stability theorem concerns a fixed-length two-deletion, one-insertio
 
 <details>
 <summary>Exact scope and evidence provenance</summary>
+
+### An explicit midpoint–outer edit misses exactly 3r+1 distances
+
+Deleting C_r and R+b and adding C_r+a leaves three disjoint families of holes for every r≥2. The exact symbolic replay verifies all radii and no optimality is asserted.
+
+Formalization: **UNFORMALIZED**. Literature: **PRIORITY_UNCHECKED**.
+Evidence baseline: `eb74bbf7d1ce7d01d7e5081c29a399d186767ce6`. No CI execution is claimed for this entry. Inspect the proof and its assumptions.
+
+### Squared asymptotic upper bound 1459/500 = 2.918
+
+For every L there is N > L and a finite complete restricted ruler A on [0,N] with 500 times the squared cardinality at most 1459N. Lean kernel checks the end-to-end theorem. The LP-only coefficient 2.917738219251 is not the asserted bound.
+
+Formalization: **LEAN_VERIFIED_AT_COMMIT**. Literature: **PRIORITY_UNCHECKED**.
+Evidence baseline: `eb74bbf7d1ce7d01d7e5081c29a399d186767ce6`. No CI execution is claimed for this entry. Inspect the proof and its assumptions.
+
+Verified declaration `SparseRulers.restricted_rulers_1459_500` at `eb74bbf7d1ce7d01d7e5081c29a399d186767ce6`. [Lean source](runs/2026-11-30-exact-certificates/formal/SparseRulers/Main.lean)
 
 ### No perfect two-delete, one-insert repair
 
@@ -87,6 +105,7 @@ Does every cap–junction edit miss at least r+6 distances for r ≥ 5? The expl
 - [Paper artifacts](../../../paper)
 - [Two-researcher match and referee replay](../../benchmarks/erdos-duel/README.md)
 - [Frozen holdout prediction](runs/2026-11-28-exterior-repair/gpu/PREDICTION.md)
+- [Research note: 2.918 upper bound (PDF)](runs/2026-11-30-exact-certificates/manuscript/erdos-170-lean-upper-bound-2918.pdf)
 
 [Reproduce the existing studies](../../REPRODUCING.md). A new catalog entry does not automatically run a new verifier.
 

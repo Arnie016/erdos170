@@ -9,9 +9,9 @@ Project labels describe work in this repository, not externally verified open/so
 | Problem | Project focus | Latest registered result | Next question |
 |---|---|---|---|
 | [Erdős #117: Abelian subgroup covers](erdos-117/README.md) | ACTIVE | 2026-11-28 | Can a three-output alternating map on five binary coordinates outside the graphical family have a strict gap between its cover and clique numbers? |
-| [Erdős #170: Sparse rulers and difference bases](erdos-170/README.md) | RETAINED | 2026-11-28 | Does every cap–junction edit miss at least r+6 distances for r ≥ 5? The explicit construction attains r+6. The sharp all-pairs lower bound r+5 remains open. |
+| [Erdős #170: Sparse rulers and difference bases](erdos-170/README.md) | RETAINED | 2026-11-30 | Does every cap–junction edit miss at least r+6 distances for r ≥ 5? The explicit construction attains r+6. The sharp all-pairs lower bound r+5 remains open. |
 | [Modular distinct subset sums](modular-subset-sums/README.md) | PARKED | 2026-10-05 | At n=7 and modulus 133, can an admissible set require more than one replacement to reach a signed, unit-scaled powers-of-two set? |
 
 [Edit the catalog](catalog.json) and regenerate with `python3 research-lab/tools/catalog.py --write`.
 
-Navigation updated: 2026-11-28. This date is not a mathematical discovery date.
+Navigation updated: 2026-11-30. This date is not a mathematical discovery date.
