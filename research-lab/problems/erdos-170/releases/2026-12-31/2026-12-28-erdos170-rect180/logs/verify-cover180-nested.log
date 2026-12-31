@@ -1,0 +1,7 @@
+9 parent roots PASS
+13 non-all-ones leaves PASS; prefix partition complete
+cell 0 0 PASS 96191 child caps
+cell 0 1 PASS 24291 child caps
+cell 1 0 PASS 154296 parent caps
+cell 1 1 PASS 135741 parent caps
+all-ones cells 4 /4 PASS

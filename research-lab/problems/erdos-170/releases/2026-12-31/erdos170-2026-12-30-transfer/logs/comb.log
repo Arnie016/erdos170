@@ -1,0 +1,8 @@
+area span variance*12 189/10000 7551/100000 11430693/2000000000
+K P N D 981/2500 4901/12500 106/105 137/62500 anchor caps 588218756717/937500000000 6024031319409/9687500000000
+outer charge <19/10^6 and total charge <.009
+outer max absolute price, integer part 7040961866180639093463078220259027096854021117
+total max absolute price, integer part 7040961865944625577369395513409975775818892388
+PASS disjunction constants, orthogonal gap of comb, both polynomial rows
+affine majorant intercept and slope 19380115921220977/50273984313000000 979000000000/50273984313
+PASS required linear charge >.015, model charge <.0094

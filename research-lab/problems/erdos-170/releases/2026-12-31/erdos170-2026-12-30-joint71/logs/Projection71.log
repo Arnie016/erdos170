@@ -1,0 +1,5 @@
+'Joint71.midpoint_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint71.covariance_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint71.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint71.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint71.mass_stronger' depends on axioms: [propext, Classical.choice, Quot.sound]

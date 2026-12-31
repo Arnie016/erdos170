@@ -1,0 +1,2 @@
+'rectangle180_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'contraction_fixed_points_agree' depends on axioms: [propext, Classical.choice, Quot.sound]

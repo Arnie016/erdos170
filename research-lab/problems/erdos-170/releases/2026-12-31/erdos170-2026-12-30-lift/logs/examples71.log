@@ -1,0 +1,8 @@
+two-center exclusion at s, a, b, H bound 41/500 11/50 349/500 2.3563369099908483e-06
+25 mean in [floor/1e12,(floor+1)/1e12] 559960469497
+57 mean in [floor/1e12,(floor+1)/1e12] 32948082989
+two-center exclusion at s, a, b, H bound 93/500 43/100 48/125 2.5457668050123e-06
+25 mean in [floor/1e12,(floor+1)/1e12] 533001562443
+57 mean in [floor/1e12,(floor+1)/1e12] 58020773388
+uniform H bound (componentwise minima) 1.2243458072155954e-06
+PASS continuum by affine interpolation and derivative bound, collision polynomial and box, single lag

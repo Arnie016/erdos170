@@ -1,0 +1,30 @@
+{
+  "target": "6091/2500",
+  "pieces": 32768,
+  "results": [
+    {
+      "a": "0",
+      "b": "0.7507",
+      "upper_ceiling_e12": 750629035749,
+      "spare_floor_e12": 70964251,
+      "excluded": [
+        178,
+        179,
+        180,
+        181
+      ]
+    },
+    {
+      "a": "0.88",
+      "b": "0.029",
+      "upper_ceiling_e12": 28609337869,
+      "spare_floor_e12": 390662131,
+      "excluded": [
+        63,
+        172,
+        178
+      ]
+    }
+  ],
+  "damaged_rejected": 2
+}

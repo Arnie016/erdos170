@@ -1,0 +1,2 @@
+R=6091/2500 cell lo [468625000, 123500000, 231238831, 91889806] hi [484312500, 139187500, 247227352, 103072576]; 21 windows re-verified (30s); margin tested 1944 e-9
+PASS: 34 mark controls re-checked literally at all 2447 lag columns with 4 slopes each (packed entries equal the literal Fractions; all columns > 0 after slopes); 8 sampled controls used the direct test; smallest corrected entry 2.841e-06 at control 540 (59s)

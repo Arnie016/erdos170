@@ -1,0 +1,488 @@
+[
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/challenge.py",
+    "source": "anc/challenge.py",
+    "source_sha256": "a8b42e4927f4bd6f61fcd63a107b76f4a5a5c4c7b8e781c2cf0b6f90dcf3b059",
+    "output_sha256": "a8b42e4927f4bd6f61fcd63a107b76f4a5a5c4c7b8e781c2cf0b6f90dcf3b059"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/data.json",
+    "source": "anc/data.json",
+    "source_sha256": "6b306a958003e399eb33fd11f933c1a1d476145b262b5e15ff76d4dd41f87257",
+    "output_sha256": "6b306a958003e399eb33fd11f933c1a1d476145b262b5e15ff76d4dd41f87257"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/guide.json",
+    "source": "anc/guide.json",
+    "source_sha256": "a01b2a3770cc68cd6a7dbb81ab9a2580759a03c0e49becd37cd35f8984dd7391",
+    "output_sha256": "a01b2a3770cc68cd6a7dbb81ab9a2580759a03c0e49becd37cd35f8984dd7391"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/integer/balls.py",
+    "source": "anc/integer/balls.py",
+    "source_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088",
+    "output_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/integer/control.py",
+    "source": "anc/integer/control.py",
+    "source_sha256": "41c888f0eecc65b9239190bc7c15e81b9544ffc27153f910efefc33f3399f1b9",
+    "output_sha256": "41c888f0eecc65b9239190bc7c15e81b9544ffc27153f910efefc33f3399f1b9"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/integer/dual.py",
+    "source": "anc/integer/dual.py",
+    "source_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49",
+    "output_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/integer/rules.py",
+    "source": "anc/integer/rules.py",
+    "source_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0",
+    "output_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/integer/short.py",
+    "source": "anc/integer/short.py",
+    "source_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b",
+    "output_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/lean-report.json",
+    "source": "anc/lean-report.json",
+    "source_sha256": "9a4d529bea6071496d3a25b29bb6a936be836bdfedad6a3d9543918036fe1f7e",
+    "output_sha256": "9a4d529bea6071496d3a25b29bb6a936be836bdfedad6a3d9543918036fe1f7e"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/least.py",
+    "source": "anc/least.py",
+    "source_sha256": "dcc7a3c1ff9564bc2754f98bfe14961077490cadecac57a559e4bc23241b719a",
+    "output_sha256": "dcc7a3c1ff9564bc2754f98bfe14961077490cadecac57a559e4bc23241b719a"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/manifest.json",
+    "source": "anc/manifest.json",
+    "source_sha256": "6c94740478d436a4b75c99c3d2afe6d94f4f6cf889f2ae148b9078fc453efb8d",
+    "output_sha256": "6c94740478d436a4b75c99c3d2afe6d94f4f6cf889f2ae148b9078fc453efb8d"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/other/charts.py",
+    "source": "anc/other/charts.py",
+    "source_sha256": "0ad42ac5b5aadf71c1064897a703ce91827c4ed0631af05d45c52e9b235a6b60",
+    "output_sha256": "0ad42ac5b5aadf71c1064897a703ce91827c4ed0631af05d45c52e9b235a6b60"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/other/independent.py",
+    "source": "anc/other/independent.py",
+    "source_sha256": "b3c850bb2cf9ba063315ef6d74ee4ecefec24409d01de4404994463824f09b16",
+    "output_sha256": "b3c850bb2cf9ba063315ef6d74ee4ecefec24409d01de4404994463824f09b16"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/other/propose.py",
+    "source": "anc/other/propose.py",
+    "source_sha256": "d64d502e83edd80e9e13c64c2fc1d05d8185378eb5e98155df59ef041dea4421",
+    "output_sha256": "d64d502e83edd80e9e13c64c2fc1d05d8185378eb5e98155df59ef041dea4421"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/other/support.py",
+    "source": "anc/other/support.py",
+    "source_sha256": "00002f3d12460bd9f17532e5242daf5e2347f9ab4fe9d3c9e6c8c70e141c0b7c",
+    "output_sha256": "00002f3d12460bd9f17532e5242daf5e2347f9ab4fe9d3c9e6c8c70e141c0b7c"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/quick.py",
+    "source": "anc/quick.py",
+    "source_sha256": "021ed5498de4eb61805b16ecd46f6827d54b65020f9a7d500c0f6a68ef4b5705",
+    "output_sha256": "021ed5498de4eb61805b16ecd46f6827d54b65020f9a7d500c0f6a68ef4b5705"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/reuse.py",
+    "source": "anc/reuse.py",
+    "source_sha256": "7cebd2dc00cdd1afd1ea6aed625e0d2006cccfcc6329ab16d136a2f0d68bcdf2",
+    "output_sha256": "7cebd2dc00cdd1afd1ea6aed625e0d2006cccfcc6329ab16d136a2f0d68bcdf2"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/spot.py",
+    "source": "anc/spot.py",
+    "source_sha256": "1b223fc1d31c45cbb621088c4465effbf4eef2f5aab25fb02f0c5ec8b8e35de6",
+    "output_sha256": "1b223fc1d31c45cbb621088c4465effbf4eef2f5aab25fb02f0c5ec8b8e35de6"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/supported.json",
+    "source": "anc/supported.json",
+    "source_sha256": "afc9ace32a7a3035a73eb5ce7de2fbae3045258ee75ee3fe8de8021228eea9a8",
+    "output_sha256": "afc9ace32a7a3035a73eb5ce7de2fbae3045258ee75ee3fe8de8021228eea9a8"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/supported.py",
+    "source": "anc/supported.py",
+    "source_sha256": "7b19e26a0aa35a9fb4291a173e5fd80bcc85b9a1d643eaa38ac3a9ce21fa8dbf",
+    "output_sha256": "7b19e26a0aa35a9fb4291a173e5fd80bcc85b9a1d643eaa38ac3a9ce21fa8dbf"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/verify.py",
+    "source": "anc/verify.py",
+    "source_sha256": "059bb37366c190533d8e66ceafe3e0646c590dcd269522ead5c9791e0d042620",
+    "output_sha256": "059bb37366c190533d8e66ceafe3e0646c590dcd269522ead5c9791e0d042620"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/estilo.tex",
+    "source": "estilo.tex",
+    "source_sha256": "cb3e8484aea1c35884e62522c2c5f15f3ed45c50444b78f8686bf688e4f036ca",
+    "output_sha256": "cb3e8484aea1c35884e62522c2c5f15f3ed45c50444b78f8686bf688e4f036ca"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/main.tex",
+    "source": "main.tex",
+    "source_sha256": "fa4a7cbc05fce5902d7032c33f921eb03dd07dc8be30de8d244d85a5703a3b65",
+    "output_sha256": "fa4a7cbc05fce5902d7032c33f921eb03dd07dc8be30de8d244d85a5703a3b65"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/paper-v2.pdf",
+    "source": "paper-v2.pdf",
+    "source_sha256": "7aad9663542701cb6787ffce0e1b92d468f740178cccee1aec3ea35c16029fe8",
+    "output_sha256": "7aad9663542701cb6787ffce0e1b92d468f740178cccee1aec3ea35c16029fe8"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/programs/hexmod-R-parameterised/balls.py",
+    "source": "anc/integer/balls.py",
+    "source_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088",
+    "output_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/programs/hexmod-R-parameterised/control.py",
+    "source": "anc/integer/control.py",
+    "source_sha256": "41c888f0eecc65b9239190bc7c15e81b9544ffc27153f910efefc33f3399f1b9",
+    "output_sha256": "93ad9efbacc3943a7d048d414506816c208c6305a946964fa630e0ee34f32b6d",
+    "edits": [
+      {
+        "start": 8,
+        "end": 9,
+        "replacement": [
+          "import os\n",
+          "_num,_den=map(int,os.environ.get('HEX_R','1949/800').split('/'))\n",
+          "R=rat(_num,_den)\n"
+        ]
+      }
+    ]
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/programs/hexmod-R-parameterised/dual.py",
+    "source": "anc/integer/dual.py",
+    "source_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49",
+    "output_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/programs/hexmod-R-parameterised/rules.py",
+    "source": "anc/integer/rules.py",
+    "source_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0",
+    "output_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly/programs/hexmod-R-parameterised/short.py",
+    "source": "anc/integer/short.py",
+    "source_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b",
+    "output_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly-b/programs/hexmod/balls.py",
+    "source": "anc/integer/balls.py",
+    "source_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088",
+    "output_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly-b/programs/hexmod/control.py",
+    "source": "anc/integer/control.py",
+    "source_sha256": "41c888f0eecc65b9239190bc7c15e81b9544ffc27153f910efefc33f3399f1b9",
+    "output_sha256": "93ad9efbacc3943a7d048d414506816c208c6305a946964fa630e0ee34f32b6d",
+    "edits": [
+      {
+        "start": 8,
+        "end": 9,
+        "replacement": [
+          "import os\n",
+          "_num,_den=map(int,os.environ.get('HEX_R','1949/800').split('/'))\n",
+          "R=rat(_num,_den)\n"
+        ]
+      }
+    ]
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly-b/programs/hexmod/dual.py",
+    "source": "anc/integer/dual.py",
+    "source_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49",
+    "output_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly-b/programs/hexmod/rules.py",
+    "source": "anc/integer/rules.py",
+    "source_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0",
+    "output_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0"
+  },
+  {
+    "target": "2026-12-23-erdos170-weekly-b/programs/hexmod/short.py",
+    "source": "anc/integer/short.py",
+    "source_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b",
+    "output_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/data/original-data.json",
+    "source": "anc/data.json",
+    "source_sha256": "6b306a958003e399eb33fd11f933c1a1d476145b262b5e15ff76d4dd41f87257",
+    "output_sha256": "6b306a958003e399eb33fd11f933c1a1d476145b262b5e15ff76d4dd41f87257"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/programs/hexmod/balls.py",
+    "source": "anc/integer/balls.py",
+    "source_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088",
+    "output_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/programs/hexmod/control.py",
+    "source": "anc/integer/control.py",
+    "source_sha256": "41c888f0eecc65b9239190bc7c15e81b9544ffc27153f910efefc33f3399f1b9",
+    "output_sha256": "93ad9efbacc3943a7d048d414506816c208c6305a946964fa630e0ee34f32b6d",
+    "edits": [
+      {
+        "start": 8,
+        "end": 9,
+        "replacement": [
+          "import os\n",
+          "_num,_den=map(int,os.environ.get('HEX_R','1949/800').split('/'))\n",
+          "R=rat(_num,_den)\n"
+        ]
+      }
+    ]
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/programs/hexmod/dual.py",
+    "source": "anc/integer/dual.py",
+    "source_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49",
+    "output_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/programs/hexmod/rules.py",
+    "source": "anc/integer/rules.py",
+    "source_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0",
+    "output_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/programs/hexmod/short.py",
+    "source": "anc/integer/short.py",
+    "source_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b",
+    "output_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/rect10-audit/balls.py",
+    "source": "anc/integer/balls.py",
+    "source_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088",
+    "output_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/rect10-audit/control.py",
+    "source": "anc/integer/control.py",
+    "source_sha256": "41c888f0eecc65b9239190bc7c15e81b9544ffc27153f910efefc33f3399f1b9",
+    "output_sha256": "26bf7a8cf7cbcc45bccc32245ec19d231ed13d48aa820f2d8622429bd9829cb2",
+    "edits": [
+      {
+        "start": 8,
+        "end": 9,
+        "replacement": [
+          "R=rat(6091,2500)\n"
+        ]
+      }
+    ]
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/rect10-audit/dual.py",
+    "source": "anc/integer/dual.py",
+    "source_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49",
+    "output_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/rect10-audit/rules.py",
+    "source": "anc/integer/rules.py",
+    "source_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0",
+    "output_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/rect10-audit/short.py",
+    "source": "anc/integer/short.py",
+    "source_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b",
+    "output_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/rect180-audit/balls.py",
+    "source": "anc/integer/balls.py",
+    "source_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088",
+    "output_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/rect180-audit/control.py",
+    "source": "anc/integer/control.py",
+    "source_sha256": "41c888f0eecc65b9239190bc7c15e81b9544ffc27153f910efefc33f3399f1b9",
+    "output_sha256": "26bf7a8cf7cbcc45bccc32245ec19d231ed13d48aa820f2d8622429bd9829cb2",
+    "edits": [
+      {
+        "start": 8,
+        "end": 9,
+        "replacement": [
+          "R=rat(6091,2500)\n"
+        ]
+      }
+    ]
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/rect180-audit/dual.py",
+    "source": "anc/integer/dual.py",
+    "source_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49",
+    "output_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/rect180-audit/rules.py",
+    "source": "anc/integer/rules.py",
+    "source_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0",
+    "output_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0"
+  },
+  {
+    "target": "2026-12-28-erdos170-rect180/rect180-audit/short.py",
+    "source": "anc/integer/short.py",
+    "source_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b",
+    "output_sha256": "717f1987ae312dfd00d3d5ae981ec1d9c9250003cd4b346d8e75409149d3385b"
+  },
+  {
+    "target": "erdos170-2026-12-30-reconciliation/inputs/snapshot/2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/data.json",
+    "source": "anc/data.json",
+    "source_sha256": "6b306a958003e399eb33fd11f933c1a1d476145b262b5e15ff76d4dd41f87257",
+    "output_sha256": "6b306a958003e399eb33fd11f933c1a1d476145b262b5e15ff76d4dd41f87257"
+  },
+  {
+    "target": "erdos170-2026-12-30-reconciliation/inputs/snapshot/2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/verify.py",
+    "source": "anc/verify.py",
+    "source_sha256": "059bb37366c190533d8e66ceafe3e0646c590dcd269522ead5c9791e0d042620",
+    "output_sha256": "059bb37366c190533d8e66ceafe3e0646c590dcd269522ead5c9791e0d042620"
+  },
+  {
+    "target": "erdos170-2026-12-30-reconciliation/inputs/snapshot/2026-12-23-erdos170-weekly-b/programs/hexmod/balls.py",
+    "source": "anc/integer/balls.py",
+    "source_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088",
+    "output_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088"
+  },
+  {
+    "target": "erdos170-2026-12-30-reconciliation/inputs/snapshot/2026-12-23-erdos170-weekly-b/programs/hexmod/control.py",
+    "source": "anc/integer/control.py",
+    "source_sha256": "41c888f0eecc65b9239190bc7c15e81b9544ffc27153f910efefc33f3399f1b9",
+    "output_sha256": "93ad9efbacc3943a7d048d414506816c208c6305a946964fa630e0ee34f32b6d",
+    "edits": [
+      {
+        "start": 8,
+        "end": 9,
+        "replacement": [
+          "import os\n",
+          "_num,_den=map(int,os.environ.get('HEX_R','1949/800').split('/'))\n",
+          "R=rat(_num,_den)\n"
+        ]
+      }
+    ]
+  },
+  {
+    "target": "erdos170-2026-12-30-reconciliation/inputs/snapshot/2026-12-23-erdos170-weekly-b/programs/hexmod/dual.py",
+    "source": "anc/integer/dual.py",
+    "source_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49",
+    "output_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49"
+  },
+  {
+    "target": "erdos170-2026-12-30-reconciliation/inputs/snapshot/2026-12-23-erdos170-weekly-b/programs/hexmod/rules.py",
+    "source": "anc/integer/rules.py",
+    "source_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0",
+    "output_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0"
+  },
+  {
+    "target": "erdos170-2026-12-30-reconciliation/inputs/v2-profile.json",
+    "source": "anc/supported.json",
+    "source_sha256": "afc9ace32a7a3035a73eb5ce7de2fbae3045258ee75ee3fe8de8021228eea9a8",
+    "output_sha256": "afc9ace32a7a3035a73eb5ce7de2fbae3045258ee75ee3fe8de8021228eea9a8"
+  },
+  {
+    "target": "erdos170-2026-12-30-lift/inputs/balls.py",
+    "source": "anc/integer/balls.py",
+    "source_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088",
+    "output_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088"
+  },
+  {
+    "target": "erdos170-2026-12-30-lift/inputs/control.py",
+    "source": "anc/integer/control.py",
+    "source_sha256": "41c888f0eecc65b9239190bc7c15e81b9544ffc27153f910efefc33f3399f1b9",
+    "output_sha256": "93ad9efbacc3943a7d048d414506816c208c6305a946964fa630e0ee34f32b6d",
+    "edits": [
+      {
+        "start": 8,
+        "end": 9,
+        "replacement": [
+          "import os\n",
+          "_num,_den=map(int,os.environ.get('HEX_R','1949/800').split('/'))\n",
+          "R=rat(_num,_den)\n"
+        ]
+      }
+    ]
+  },
+  {
+    "target": "erdos170-2026-12-30-lift/inputs/dual.py",
+    "source": "anc/integer/dual.py",
+    "source_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49",
+    "output_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49"
+  },
+  {
+    "target": "erdos170-2026-12-30-lift/inputs/snapshot/2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/data.json",
+    "source": "anc/data.json",
+    "source_sha256": "6b306a958003e399eb33fd11f933c1a1d476145b262b5e15ff76d4dd41f87257",
+    "output_sha256": "6b306a958003e399eb33fd11f933c1a1d476145b262b5e15ff76d4dd41f87257"
+  },
+  {
+    "target": "erdos170-2026-12-30-lift/inputs/snapshot/2026-12-23-erdos170-weekly/data/hexagon-2612.03517v2/anc/verify.py",
+    "source": "anc/verify.py",
+    "source_sha256": "059bb37366c190533d8e66ceafe3e0646c590dcd269522ead5c9791e0d042620",
+    "output_sha256": "059bb37366c190533d8e66ceafe3e0646c590dcd269522ead5c9791e0d042620"
+  },
+  {
+    "target": "erdos170-2026-12-30-lift/inputs/snapshot/2026-12-23-erdos170-weekly-b/programs/hexmod/balls.py",
+    "source": "anc/integer/balls.py",
+    "source_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088",
+    "output_sha256": "9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088"
+  },
+  {
+    "target": "erdos170-2026-12-30-lift/inputs/snapshot/2026-12-23-erdos170-weekly-b/programs/hexmod/control.py",
+    "source": "anc/integer/control.py",
+    "source_sha256": "41c888f0eecc65b9239190bc7c15e81b9544ffc27153f910efefc33f3399f1b9",
+    "output_sha256": "93ad9efbacc3943a7d048d414506816c208c6305a946964fa630e0ee34f32b6d",
+    "edits": [
+      {
+        "start": 8,
+        "end": 9,
+        "replacement": [
+          "import os\n",
+          "_num,_den=map(int,os.environ.get('HEX_R','1949/800').split('/'))\n",
+          "R=rat(_num,_den)\n"
+        ]
+      }
+    ]
+  },
+  {
+    "target": "erdos170-2026-12-30-lift/inputs/snapshot/2026-12-23-erdos170-weekly-b/programs/hexmod/dual.py",
+    "source": "anc/integer/dual.py",
+    "source_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49",
+    "output_sha256": "ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49"
+  },
+  {
+    "target": "erdos170-2026-12-30-lift/inputs/snapshot/2026-12-23-erdos170-weekly-b/programs/hexmod/rules.py",
+    "source": "anc/integer/rules.py",
+    "source_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0",
+    "output_sha256": "f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0"
+  },
+  {
+    "target": "erdos170-2026-12-30-transfer/inputs/data.json",
+    "source": "anc/data.json",
+    "source_sha256": "6b306a958003e399eb33fd11f933c1a1d476145b262b5e15ff76d4dd41f87257",
+    "output_sha256": "6b306a958003e399eb33fd11f933c1a1d476145b262b5e15ff76d4dd41f87257"
+  }
+]

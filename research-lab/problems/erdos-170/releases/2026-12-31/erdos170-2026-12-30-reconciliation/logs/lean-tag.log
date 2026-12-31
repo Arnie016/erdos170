@@ -1,0 +1,6 @@
+Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+def SparseRulers.CarryFolding.IsCompleteRestrictedRuler : ℕ → Finset ℕ → Prop :=
+fun N A => (∀ a ∈ A, a ≤ N) ∧ ∀ (d : ℕ), 1 ≤ d → d ≤ N → ∃ a ∈ A, a + d ∈ A
+SparseRulers.restricted_rulers_73_25 (L : ℕ) :
+  ∃ N > L, ∃ A, SparseRulers.CarryFolding.IsCompleteRestrictedRuler N A ∧ 25 * A.card ^ 2 ≤ 73 * N
+'SparseRulers.restricted_rulers_73_25' depends on axioms: [propext, Classical.choice, Quot.sound]

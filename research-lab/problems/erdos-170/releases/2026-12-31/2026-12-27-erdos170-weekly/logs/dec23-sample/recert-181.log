@@ -1,0 +1,2 @@
+R=6091/2500 rect 181 windows 9, failing windows (integer root check): [(8, '()')]
+SUMMARY rect 181 leaves 14 pass 12 fail ['111111111', '111111110'] time 25s

@@ -1,0 +1,71 @@
+{
+  "sha256": "00dbd737bd8436c4fe8aaf6b86bfae5c8732f2b249db4655b8eecdf1bbd27d7a",
+  "theta": "2239/500",
+  "cap": "29/1000",
+  "records": 97,
+  "bins": {
+    "3/50": {
+      "weight": 0.012770537584970019,
+      "approx_cos": 0.008479794029828515,
+      "approx_sin": -0.29520625689166846,
+      "component_floor_e6": 295206,
+      "violates": true
+    },
+    "marginal": {
+      "weight": 1.0,
+      "approx_cos": 0.011235500083376985,
+      "approx_sin": 0.011235500083671853,
+      "component_floor_e6": 11235,
+      "violates": false
+    },
+    "3/25": {
+      "weight": 0.15038051380836687,
+      "approx_cos": 0.17753067282359433,
+      "approx_sin": -0.07098188188808366,
+      "component_floor_e6": 177530,
+      "violates": true
+    },
+    "501/500": {
+      "weight": 0.009200488119042375,
+      "approx_cos": -0.7539113219526822,
+      "approx_sin": -0.1409711789389234,
+      "component_floor_e6": 753911,
+      "violates": true
+    },
+    "2/25": {
+      "weight": 0.4047615689633134,
+      "approx_cos": -0.01576735699997196,
+      "approx_sin": 0.07931456092167118,
+      "component_floor_e6": 79314,
+      "violates": true
+    },
+    "star": {
+      "weight": 0.32737180424341333,
+      "approx_cos": -0.027292154202829003,
+      "approx_sin": 0.0399703757771508,
+      "component_floor_e6": 39970,
+      "violates": true
+    },
+    "1/50": {
+      "weight": 0.03556187028470035,
+      "approx_cos": 0.12142075443595239,
+      "approx_sin": -0.0827174007068144,
+      "component_floor_e6": 121420,
+      "violates": true
+    },
+    "4/25": {
+      "weight": 0.03597818951893588,
+      "approx_cos": 0.5173221763718988,
+      "approx_sin": -0.09612764849709983,
+      "component_floor_e6": 517322,
+      "violates": true
+    },
+    "1/10": {
+      "weight": 0.023975027477257792,
+      "approx_cos": -0.6776699462856043,
+      "approx_sin": -0.49267254133880906,
+      "component_floor_e6": 677669,
+      "violates": true
+    }
+  }
+}

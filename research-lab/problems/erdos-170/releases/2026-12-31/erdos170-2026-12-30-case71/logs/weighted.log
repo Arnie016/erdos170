@@ -1,0 +1,3 @@
+upper endpoints in 1e-32. max price norm 624159544544112228382501100078500 sum of weights 12511194709786811487240135798172367 weighted norms 17207272975837072042556738788630772
+PASS every coupled 27-mode law in scope has max residual >.00185 or weighted sum >.0512
+PASS sum-norm distance to B strictly greater than 1/3400 under the same hypotheses

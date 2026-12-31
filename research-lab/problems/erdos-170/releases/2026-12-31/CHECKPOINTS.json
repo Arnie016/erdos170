@@ -1,0 +1,67 @@
+[
+  {
+    "checkpoint": "2026-12-23-erdos170-allones-cells",
+    "included": 535,
+    "omitted": 0
+  },
+  {
+    "checkpoint": "2026-12-23-erdos170-weekly",
+    "included": 26,
+    "omitted": 30
+  },
+  {
+    "checkpoint": "2026-12-23-erdos170-weekly-b",
+    "included": 107,
+    "omitted": 16
+  },
+  {
+    "checkpoint": "2026-12-27-erdos170-recovered-certificate",
+    "included": 13,
+    "omitted": 0
+  },
+  {
+    "checkpoint": "2026-12-27-erdos170-weekly",
+    "included": 154,
+    "omitted": 2
+  },
+  {
+    "checkpoint": "2026-12-28-erdos170-rect180",
+    "included": 46,
+    "omitted": 16
+  },
+  {
+    "checkpoint": "erdos170-2026-12-26",
+    "included": 327,
+    "omitted": 4
+  },
+  {
+    "checkpoint": "erdos170-2026-12-26-audit",
+    "included": 82,
+    "omitted": 2
+  },
+  {
+    "checkpoint": "erdos170-2026-12-30-case71",
+    "included": 88,
+    "omitted": 1
+  },
+  {
+    "checkpoint": "erdos170-2026-12-30-joint71",
+    "included": 95,
+    "omitted": 0
+  },
+  {
+    "checkpoint": "erdos170-2026-12-30-lift",
+    "included": 74,
+    "omitted": 10
+  },
+  {
+    "checkpoint": "erdos170-2026-12-30-reconciliation",
+    "included": 82,
+    "omitted": 8
+  },
+  {
+    "checkpoint": "erdos170-2026-12-30-transfer",
+    "included": 65,
+    "omitted": 3
+  }
+]

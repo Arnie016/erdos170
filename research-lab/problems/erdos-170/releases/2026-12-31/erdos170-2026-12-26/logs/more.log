@@ -1,0 +1,24 @@
+rect 69 windows 27 of 27 features none
+word 111111111111111111111111111 Y 0.370231592
+  bootstrap (optimistic polygon) margin 2.8212e-04
+  round 0: marks 121, coarse margin 2.7899e-04, pool margin (exact norms) -2.4514e-04
+  round 1: marks 129, coarse margin 2.6192e-04, pool margin (exact norms) 1.5856e-04
+  round 2: marks 136, coarse margin 2.6054e-04, pool margin (exact norms) 2.3530e-04
+  round 3: marks 138, coarse margin 2.6029e-04, pool margin (exact norms) 2.5314e-04
+20:32:39 111111111111111111111111111 pass 0.0002531369611563305
+rect 31 windows 27 of 27 features none
+word 111111111111111111111111111 Y 0.503543632
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+20:32:39 111111111111111111111111111 no_candidate None
+rect 32 windows 27 of 27 features none
+word 111111111111111111111111111 Y 0.511289038
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+20:32:39 111111111111111111111111111 no_candidate None
+rect 64 windows 13 of 13 features none
+word 1111111111111 Y 0.759725889
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+20:32:39 1111111111111 no_candidate None
+rect 67 windows 13 of 13 features none
+word 1111111111111 Y 0.674318344
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+20:32:40 1111111111111 no_candidate None

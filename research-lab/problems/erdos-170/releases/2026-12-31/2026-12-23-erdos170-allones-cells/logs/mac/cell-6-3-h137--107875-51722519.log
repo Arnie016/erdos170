@@ -1,0 +1,4 @@
+  21 windows pass exactly, 0 retries, 11s
+  bootstrap (optimistic polygon) margin 1.7035e-05
+  round 0: marks 121, coarse margin 1.7130e-05, pool margin (exact norms) -1.8063e-04
+  round 1: marks 140, coarse margin 1.5430e-05, pool margin (exact norms) -3.5420e-05

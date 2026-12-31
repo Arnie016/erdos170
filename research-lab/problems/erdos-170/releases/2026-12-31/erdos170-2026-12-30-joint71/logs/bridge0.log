@@ -1,0 +1,100 @@
+PASS bridge 0 chunk 0 minimum margin 171940963719322576268078177654 max K 99379247068199963372887850451 max center residual 29823296263156425279 in 1e-32
+0 mark leaves 257 depth 1 margin 1e-6 43551
+1 mark leaves 256 depth 0 margin 1e-6 31778
+2 mark leaves 256 depth 0 margin 1e-6 18052
+3 mark leaves 256 depth 0 margin 1e-6 40734
+4 mark leaves 256 depth 0 margin 1e-6 15729
+5 mark leaves 256 depth 0 margin 1e-6 45093
+6 mark leaves 256 depth 0 margin 1e-6 28473
+7 mark leaves 256 depth 0 margin 1e-6 44082
+PASS band 0 chunk 0 mark settings 8 leaves 2049 depth 1
+PASS bridge 0 chunk 1 minimum margin 834061301197611620114200274621 max K 94102301668213545864865688992 max center residual 26588110124640299451 in 1e-32
+8 mark leaves 256 depth 0 margin 1e-6 45093
+9 mark leaves 256 depth 0 margin 1e-6 45093
+10 mark leaves 257 depth 1 margin 1e-6 43126
+11 mark leaves 256 depth 0 margin 1e-6 32747
+12 mark leaves 258 depth 2 margin 1e-6 28756
+13 mark leaves 256 depth 0 margin 1e-6 36851
+14 mark leaves 256 depth 0 margin 1e-6 36513
+15 mark leaves 256 depth 0 margin 1e-6 36844
+PASS band 0 chunk 1 mark settings 8 leaves 2051 depth 2
+PASS bridge 0 chunk 2 minimum margin 1415634325954833834991945336298 max K 102210966532296685998263011609 max center residual 29030347913864208459 in 1e-32
+16 mark leaves 256 depth 0 margin 1e-6 36329
+17 mark leaves 256 depth 0 margin 1e-6 40702
+18 mark leaves 256 depth 0 margin 1e-6 27067
+19 mark leaves 256 depth 0 margin 1e-6 34289
+20 mark leaves 256 depth 0 margin 1e-6 28470
+21 mark leaves 256 depth 0 margin 1e-6 33230
+22 mark leaves 256 depth 0 margin 1e-6 39954
+23 mark leaves 256 depth 0 margin 1e-6 35020
+PASS band 0 chunk 2 mark settings 8 leaves 2048 depth 0
+PASS bridge 0 chunk 3 minimum margin 2195553528683170706458655682850 max K 29455556330648320014699305292 max center residual 26870174915694166356 in 1e-32
+24 mark leaves 256 depth 0 margin 1e-6 43104
+25 mark leaves 256 depth 0 margin 1e-6 38869
+26 mark leaves 256 depth 0 margin 1e-6 45093
+27 mark leaves 256 depth 0 margin 1e-6 35366
+28 mark leaves 256 depth 0 margin 1e-6 45093
+29 mark leaves 256 depth 0 margin 1e-6 45093
+30 mark leaves 256 depth 0 margin 1e-6 44774
+31 mark leaves 256 depth 0 margin 1e-6 45093
+PASS band 0 chunk 3 mark settings 8 leaves 2048 depth 0
+PASS bridge 0 chunk 4 minimum margin 533916704882421076987772520026 max K 118197116622486079379023883442 max center residual 27272068128398330181 in 1e-32
+32 mark leaves 257 depth 1 margin 1e-6 40391
+33 mark leaves 256 depth 0 margin 1e-6 26092
+34 mark leaves 256 depth 0 margin 1e-6 23900
+35 mark leaves 256 depth 0 margin 1e-6 34583
+36 mark leaves 256 depth 0 margin 1e-6 45093
+37 mark leaves 256 depth 0 margin 1e-6 42525
+38 mark leaves 256 depth 0 margin 1e-6 45093
+39 mark leaves 256 depth 0 margin 1e-6 45093
+PASS band 0 chunk 4 mark settings 8 leaves 2049 depth 1
+PASS bridge 0 chunk 5 minimum margin 862664380264744065363608259602 max K 55268318768430889717576708767 max center residual 29019379731482890536 in 1e-32
+40 mark leaves 256 depth 0 margin 1e-6 45093
+41 mark leaves 256 depth 0 margin 1e-6 45093
+42 mark leaves 256 depth 0 margin 1e-6 45093
+43 mark leaves 256 depth 0 margin 1e-6 45093
+44 mark leaves 258 depth 2 margin 1e-6 21365
+45 mark leaves 256 depth 0 margin 1e-6 45093
+46 mark leaves 258 depth 2 margin 1e-6 43780
+47 mark leaves 256 depth 0 margin 1e-6 45093
+PASS band 0 chunk 5 mark settings 8 leaves 2052 depth 2
+PASS bridge 0 chunk 6 minimum margin 1725075217165507445109290324700 max K 119371274766686043492972052534 max center residual 29866298732852720196 in 1e-32
+48 mark leaves 258 depth 2 margin 1e-6 36132
+49 mark leaves 256 depth 0 margin 1e-6 45093
+50 mark leaves 256 depth 0 margin 1e-6 45093
+51 mark leaves 256 depth 0 margin 1e-6 45093
+52 mark leaves 256 depth 0 margin 1e-6 45093
+53 mark leaves 256 depth 0 margin 1e-6 45093
+54 mark leaves 256 depth 0 margin 1e-6 45093
+55 mark leaves 256 depth 0 margin 1e-6 45093
+PASS band 0 chunk 6 mark settings 8 leaves 2050 depth 2
+PASS bridge 0 chunk 7 minimum margin 1684311069297724120661657688043 max K 123722896848239031757912875717 max center residual 27796406242534303557 in 1e-32
+56 mark leaves 256 depth 0 margin 1e-6 45093
+57 mark leaves 256 depth 0 margin 1e-6 45093
+58 mark leaves 256 depth 0 margin 1e-6 45093
+59 mark leaves 256 depth 0 margin 1e-6 37963
+60 mark leaves 256 depth 0 margin 1e-6 45093
+61 mark leaves 256 depth 0 margin 1e-6 42424
+62 mark leaves 256 depth 0 margin 1e-6 38787
+63 mark leaves 256 depth 0 margin 1e-6 44990
+PASS band 0 chunk 7 mark settings 8 leaves 2048 depth 0
+PASS bridge 0 chunk 8 minimum margin 865345668754297234959489238010 max K 98820522376921361402652664684 max center residual 26819211397802135972 in 1e-32
+64 mark leaves 258 depth 2 margin 1e-6 33454
+65 mark leaves 258 depth 2 margin 1e-6 29590
+66 mark leaves 258 depth 2 margin 1e-6 43477
+67 mark leaves 256 depth 0 margin 1e-6 45093
+68 mark leaves 256 depth 0 margin 1e-6 39772
+69 mark leaves 256 depth 0 margin 1e-6 33257
+70 mark leaves 256 depth 0 margin 1e-6 40130
+71 mark leaves 256 depth 0 margin 1e-6 44336
+PASS band 0 chunk 8 mark settings 8 leaves 2054 depth 2
+PASS bridge 0 chunk 9 minimum margin 1350168447786231335251707803927 max K 97055172777424635206177904967 max center residual 28656433832561929583 in 1e-32
+72 mark leaves 256 depth 0 margin 1e-6 38026
+73 mark leaves 256 depth 0 margin 1e-6 42881
+74 mark leaves 256 depth 0 margin 1e-6 37645
+75 mark leaves 257 depth 1 margin 1e-6 37648
+76 mark leaves 256 depth 0 margin 1e-6 42464
+77 mark leaves 258 depth 2 margin 1e-6 34011
+78 mark leaves 256 depth 0 margin 1e-6 45093
+79 mark leaves 256 depth 0 margin 1e-6 43046
+PASS band 0 chunk 9 mark settings 8 leaves 2051 depth 2

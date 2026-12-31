@@ -1,0 +1,7 @@
+  it  0 master 7.6343e-04  exact-price worst -2.0016e-03  added 94  rows 121 (17s)
+  it  1 master 5.4627e-04  exact-price worst -2.9534e-02  added 97  rows 215 (35s)
+  it  2 master 2.8225e-04  exact-price worst -3.0423e-02  added 89  rows 312 (53s)
+  it  3 master 1.1290e-04  exact-price worst -3.1265e-02  added 91  rows 401 (73s)
+  it  4 master -0.0000e+00  exact-price worst 0.0000e+00  added 0  rows 492 (88s)
+RESULT exact-price model, R=6091/2500, two-moment rect 53, all-ones n=20, features paper: master optimum -0.000e+00, exact-price worst 0.000e+00
+  witness saved: 97 (mark, law) pairs on 67 marks

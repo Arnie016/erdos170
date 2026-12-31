@@ -1,0 +1,6 @@
+threshold first eleven positive cells 1/100000000000000 cutoff 1837/24000 d lower 0.05816494465900817
+annulus excess <= 1/4500 near AA intercept > .399, lower 17981/45000
+smoothed residual L2 squared <= 1598/1575 Fourier cap squared 351560/987399
+phase loss at 1/4 and 59/100 73002239/3125000000 1825132101/184375000000
+final quadratic separation 287/66000 0.004348484848484849
+PASS scalar comparisons only, using 3 < pi < 22/7 and the written measure argument

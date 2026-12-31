@@ -1,0 +1,16 @@
+R=6091/2500 rect 181 windows 9, failing windows (integer root check): [(8, '()')]
+  leaf 1110                         n= 4 stored mu0= 100000  integer slack at new R: 10687500
+  leaf 1101                         n= 4 stored mu0= 100000  integer slack at new R: 6687500
+  leaf 1100                         n= 4 stored mu0= 100000  integer slack at new R: 7000000
+  leaf 1011                         n= 4 stored mu0= 100000  integer slack at new R: 22500000
+  leaf 1010                         n= 4 stored mu0= 100000  integer slack at new R: 24500000
+  leaf 1000                         n= 4 stored mu0= 100000  integer slack at new R: 4218750
+  leaf 11110                        n= 5 stored mu0= 100000  integer slack at new R: 10437500
+  leaf 10011                        n= 5 stored mu0=  40112  integer slack at new R: 3156250
+  leaf 10010                        n= 5 stored mu0= 100000  integer slack at new R: 3906250
+  leaf 111110                       n= 6 stored mu0= 100000  integer slack at new R: 8312500
+  leaf 1111110                      n= 7 stored mu0= 100000  integer slack at new R: 5250000
+  leaf 11111110                     n= 8 stored mu0= 100000  integer slack at new R: 2203125
+  leaf 111111111                    n= 9 stored mu0= 250000  integer slack at new R: None
+  leaf 111111110                    n= 9 stored mu0= 250000  integer slack at new R: None
+SUMMARY rect 181 leaves 14 pass 12 fail ['111111111', '111111110'] time 23s

@@ -1,0 +1,41 @@
+rect 71 windows 27 of 27 features none
+word 111111111111111111111111111 Y 0.399564556
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+20:32:51 111111111111111111111111111 no_candidate None
+rect 74 windows 27 of 27 features none
+word 111111111111111111111111111 Y 0.480889196
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+20:32:52 111111111111111111111111111 no_candidate None
+rect 70 windows 27 of 27 features none
+word 111111111111111111111111111 Y 0.440995865
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+20:32:52 111111111111111111111111111 no_candidate None
+word 111111111111111111110 Y 0.268871623
+  bootstrap (optimistic polygon) margin 3.2095e-03
+  round 0: marks 121, coarse margin 3.1676e-03, pool margin (exact norms) 3.4997e-04
+  round 1: marks 139, coarse margin 2.6673e-03, pool margin (exact norms) 1.8302e-03
+  round 2: marks 152, coarse margin 2.5615e-03, pool margin (exact norms) 2.3091e-03
+  round 3: marks 155, coarse margin 2.5244e-03, pool margin (exact norms) 2.4062e-03
+20:33:13 111111111111111111110 pass 0.0024062164118120763
+rect 72 windows 27 of 27 features none
+word 111111111111111111111111111 Y 0.351522106
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+20:33:14 111111111111111111111111111 no_candidate None
+word 1111111111111111111111110 Y 0.241649992
+  bootstrap (optimistic polygon) margin 2.7705e-03
+  round 0: marks 121, coarse margin 2.7420e-03, pool margin (exact norms) -2.4776e-03
+  round 1: marks 143, coarse margin 2.0649e-03, pool margin (exact norms) 9.1903e-04
+  round 2: marks 155, coarse margin 1.9226e-03, pool margin (exact norms) 1.6456e-03
+  round 3: marks 160, coarse margin 1.8645e-03, pool margin (exact norms) 1.7351e-03
+20:33:39 1111111111111111111111110 pass 0.0017351471716600246
+rect 75 windows 27 of 27 features none
+word 111111111111111111111111111 Y 0.434702238
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+20:33:40 111111111111111111111111111 no_candidate None
+word 1111111111111111111110 Y 0.321608784
+  bootstrap (optimistic polygon) margin 3.0361e-03
+  round 0: marks 121, coarse margin 2.9934e-03, pool margin (exact norms) -1.6545e-03
+  round 1: marks 141, coarse margin 2.1962e-03, pool margin (exact norms) 1.3876e-03
+  round 2: marks 154, coarse margin 2.1697e-03, pool margin (exact norms) 1.9166e-03
+  round 3: marks 157, coarse margin 2.1633e-03, pool margin (exact norms) 2.0444e-03
+20:34:03 1111111111111111111110 pass 0.002044402356776322

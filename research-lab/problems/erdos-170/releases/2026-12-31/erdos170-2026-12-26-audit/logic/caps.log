@@ -1,0 +1,5 @@
+177 certificates clipped 10 windows 821 queries 2008987 literal comparisons 5.89 seconds
+45 certificates joint/tight 16 windows 1313 queries 3212911 literal comparisons 8.42 seconds
+72 certificates clipped 27 windows 2215 queries 5420105 literal comparisons 16.19 seconds
+72 wide fixed 27 windows 2215 queries 5420105 literal comparisons 18.81 seconds
+PASS cap checks 6564 queries 16062108 columns

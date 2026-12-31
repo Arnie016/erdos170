@@ -1,0 +1,35 @@
+'use strict'
+// Elementary constants for the projection penalty. All tests are exact.
+// Load inputs/arithmetic.js first. No table of fitted weights is used here.
+const Y=I(456,100),eta=I(55,10**6),U=I(1,500)
+const a0=I(2,100),b0=I(5,100),c0=I(16,100)
+const hmax=I(112,100),fac=I(45,10)
+const W0=I(337,100),W1=I(138,100),W2=I(30,100),W3=I(18,100)
+const cosh=t=>trig(complex(0,t))[1][0]
+lt(div(sq(theta),18),hmax)
+lt(div(times(2,sq(div(theta,25))),I(24,100)),hmax)
+lt(hmax,times(W2,fac))
+lt(I(12,100),denominator(I(1121,10000)))
+lt(div(times(2,sq(div(theta,25))),I(12,100)),times(W3,fac))
+const vproj=I(92,1000)
+lt(div(I(22,10),times(500,I(48,1000))),vproj)
+lt(10,minus(div(sq(theta),2),div(times(sq(sq(theta)),sq(a0)),24)))
+lt(cosh(times(a0,Y)),I(101,100))
+lt(plus(vproj,div(times(180**2,I(101,100)),20*500)),W0)
+for(let [lo,w] of [[a0,W1],[b0,W2]])
+  lt(plus(vproj,div(times(U,I(23,10)),times(9,sq(lo)))),w)
+for(let [lo,num] of [[I(24,100),5],[I(12,10),50]])
+  lt(plus(vproj,div(times(U,num),lo)),W3)
+// Along a chord contained in [.05,.16], d>=9t^2, |d'|<=21t.
+lt(sq(theta),21)
+let d=times(9,sq(b0)),slope=div(21,times(81,times(sq(b0),b0)))
+lt(times(U,plus(div(234,d),times(I(23,10),slope))),38)
+for(let w of [25,57])
+  lt(times(sq(div(theta,w)),plus(div(w,d),times(2,slope))),times(fac,38))
+lt(plus(times(fac,eta),I(1,1000000)),I(250,1000000))
+lt(plus(plus(eta,I(4,10**6)),I(1,10**9)),I(6,10**5))
+// exact endpoint identities in decimal input units
+ok(55*100*674000===11*337*1000000)
+ok(55*100*60000===11*30*1000000)
+ok(45*55===2475)
+log("PASS integral W > 55/1000000. Tail > 11/674000, or > 11/60000 without mass below .05.")

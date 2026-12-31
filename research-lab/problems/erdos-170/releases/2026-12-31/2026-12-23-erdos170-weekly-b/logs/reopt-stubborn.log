@@ -1,0 +1,4 @@
+root status per window: ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'FAIL']
+RESULT R=6091/2500 rect53 leaf 111111111111111110 (n=18): float coarse 1.731e-03 fine 1.430e-03 | exact integer slack 1382812 (units 1e-9) | 42s
+RESULT R=6091/2500 rect53 leaf 1111111111111111110 (n=19): float coarse 1.423e-03 fine 6.993e-04 | exact integer slack 617187 (units 1e-9) | 55s
+RESULT R=6091/2500 rect53 leaf 11111111111111111110 (n=20): float coarse 8.942e-04 fine 1.764e-04 | exact integer slack 95214 (units 1e-9) | 46s

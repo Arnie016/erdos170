@@ -1,0 +1,4 @@
+import SparseRulers.Main
+#print SparseRulers.CarryFolding.IsCompleteRestrictedRuler
+#check SparseRulers.restricted_rulers_1459_500
+#print axioms SparseRulers.restricted_rulers_1459_500

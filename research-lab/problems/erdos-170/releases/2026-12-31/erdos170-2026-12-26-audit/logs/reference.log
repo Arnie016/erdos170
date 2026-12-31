@@ -1,0 +1,24 @@
+reference 177
+177 roots checked 5.94
+177 joint full interval PASS 15320 in billionths 6166440 entries 48.1
+FULL TREE PASS 177 16 prefixes 512 words 396b10e763fdac357dbac5bfa486e9f4713a95f8aaf8cd3853dc437120b2cf9a 80.1 seconds
+modules [('check_joint', '1e81944fc626a22b42e9577279a9cdb61b85020fcda67cabff9f85a086e68a88'), ('rules', 'f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0'), ('dual', 'ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49'), ('control', '93ad9efbacc3943a7d048d414506816c208c6305a946964fa630e0ee34f32b6d'), ('balls', '9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088')]
+reference columns 177 8cddb18d9a0fdc72bbb78f31e1013c073ededa88f8c1523590b58748fc2f5a2d
+reference 045
+45 roots checked 9.53
+45 joint full interval PASS 10635 in billionths 6166440 entries 61.22
+FULL TREE PASS 45 21 prefixes 32768 words 78da94356f7509eb69d22c69df9a6f5c9b10ecc46194af91da5ded71ffd55447 120.19 seconds
+modules [('check_joint', '1e81944fc626a22b42e9577279a9cdb61b85020fcda67cabff9f85a086e68a88'), ('rules', 'f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0'), ('dual', 'ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49'), ('control', '93ad9efbacc3943a7d048d414506816c208c6305a946964fa630e0ee34f32b6d'), ('balls', '9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088')]
+reference columns 045 a48126d622065e4a971d6ae962b1a6a7d33d46e0d72edf8694b91c1ae05b314b
+reference 072
+72 roots checked 17.15
+72 joint full interval PASS 11753 in billionths 6166440 entries 99.11
+FULL TREE PASS 72 32 prefixes 67108864 words e142fd8bcf8d39f07f1e7329f8cec0e469670ee1980a2be465c598bcea0da929 208.52 seconds
+modules [('check_joint', '1e81944fc626a22b42e9577279a9cdb61b85020fcda67cabff9f85a086e68a88'), ('rules', 'f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0'), ('dual', 'ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49'), ('control', '93ad9efbacc3943a7d048d414506816c208c6305a946964fa630e0ee34f32b6d'), ('balls', '9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088')]
+reference columns 072 e3cb743efa17f6bb8699716f2d23d3fe5724c4a28de23f8c4c0334b2a7af24cc
+reference wide072
+72 roots checked 13.39
+72 joint full interval PASS 794 in billionths 6166440 entries 101.9
+FULL TREE PASS 72 32 prefixes 67108864 words 6fbf1d11ad77f33fb9699eb0259fd7f047f5badfab46289be75cbeab9ba91d28 203.91 seconds
+modules [('check_joint', '1e81944fc626a22b42e9577279a9cdb61b85020fcda67cabff9f85a086e68a88'), ('rules', 'f2b800888aa5b8fbd8f6e6c29f9561b8063766cbd62988ce543278b78ee15ff0'), ('dual', 'ba0a6fd95d86701c250e73aecc307e7877169d9a2ef6fe8fcffa9b2a73749b49'), ('control', '93ad9efbacc3943a7d048d414506816c208c6305a946964fa630e0ee34f32b6d'), ('balls', '9b6155d3cbb166b6f097beaa47c579f5edc1ee5ff6595fcb01f3bc72548ec088')]
+reference columns wide072 cfe683ddb2c342f823cdc09333f7a9a46cf7b536f54fee5aed0ef6b493e94109

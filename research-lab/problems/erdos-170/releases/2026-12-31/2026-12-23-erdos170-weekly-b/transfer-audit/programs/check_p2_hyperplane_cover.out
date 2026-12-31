@@ -1,0 +1,4 @@
+P2 Lemma 3.4 (simultaneous hyperplane cover), exact small instances
+    q=2, E=F_16, |B|=4, |Y|=5, rows=2, dim_F W=80: (i) D_b+D_b'=W ; (ii) D_b cap D'_y = F*const_d(w,z0) for all 6 edges ; (iii) the q+1 normals of each row are the q+1 lines of a plane  => hyperplane cover holds
+    q=3, E=F_27, |B|=5, |Y|=6, rows=2, dim_F W=72: (i) D_b+D_b'=W ; (ii) D_b cap D'_y = F*const_d(w,z0) for all 8 edges ; (iii) the q+1 normals of each row are the q+1 lines of a plane  => hyperplane cover holds
+P2 LEMMA 3.4 CHECK PASSED

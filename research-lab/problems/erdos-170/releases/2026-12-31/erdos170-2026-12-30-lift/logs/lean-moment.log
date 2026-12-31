@@ -1,0 +1,5 @@
+Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+'Condition71.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Condition71.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Condition71.averageStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Condition71.momentReject' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+  21 windows pass exactly, 0 retries, 15s
+  bootstrap (optimistic polygon) margin 2.9093e-04
+  round 0: marks 121, coarse margin 2.8877e-04, pool margin (exact norms) 1.5546e-04
+  round 1: marks 125, coarse margin 2.8750e-04, pool margin (exact norms) 2.5834e-04
+  round 2: marks 127, coarse margin 2.8728e-04, pool margin (exact norms) 2.8033e-04
+  float margin 2.8033e-04 coarse 2.8728e-04 87s
+DONE 5-0 PASS certified slack 266314 94s

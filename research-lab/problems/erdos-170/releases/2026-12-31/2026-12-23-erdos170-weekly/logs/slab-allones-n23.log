@@ -1,0 +1,5 @@
+R=2.43640 omega3=150 slab 1 (xi3 in [0.0522,0.0671]): all 23 windows pass Lemma 3; deep caps [np.float64(0.164), np.float64(0.152), np.float64(0.129), np.float64(0.102)]
+  iter  0 master tau=1.0000e+00  true worst=0.0000e+00  added 484 rows=2354
+  iter  1 master tau=6.6652e-04  true worst=-3.5749e-03  added 351 rows=2838
+  iter  2 master tau=3.2368e-04  true worst=-1.6719e-02  added 337 rows=3189
+stopped at 22:43 UTC without convergence (master LP iteration 3 > 20 min)

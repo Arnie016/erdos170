@@ -1,0 +1,2 @@
+root status per window: ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok']
+RESULT R=6091/2500 rect10 leaf 111111111111111111111111111 (n=27): float coarse 9.044e-05 fine -2.344e-05 | exact integer slack None (units 1e-9) | 20s

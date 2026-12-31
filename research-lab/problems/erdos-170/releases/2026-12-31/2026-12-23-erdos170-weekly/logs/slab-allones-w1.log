@@ -1,0 +1,6 @@
+R=2.43640 omega3=137 slab 1 (xi3 in [0.0528,0.0679]): all 21 windows pass Lemma 3; deep caps [np.float64(0.143), np.float64(0.129), np.float64(0.11), np.float64(0.088)]
+  iter  0 master tau=1.0000e+00  true worst=0.0000e+00  added 484 rows=2162
+  iter  1 master tau=1.6801e-04  true worst=-2.6744e-03  added 324 rows=2646
+  iter  2 master tau=3.3492e-05  true worst=-7.2033e-03  added 323 rows=2970
+  iter  3 master tau=-0.0000e+00  true worst=0.0000e+00  added 0 rows=3293
+RESULT all-ones leaf n=21 feats [0, 6, 14]: float margin 0.0000e+00 (17s)

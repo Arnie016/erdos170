@@ -1,0 +1,15 @@
+"""Re-optimise published leaves of rectangle 53 that fail at R=6091/2500 with their stored coefficients,
+then test with the authors' exact integer branch() (two-moment box, LP caps from logs/recert-53-6091_2500.json)."""
+import sys,time,json
+sys.path.insert(0,'/home/claude/w23/programs')
+import leafopt as LO, int_slack as I
+d=json.load(open('/home/claude/w23/logs/recert-53-6091_2500.json'))
+R=6091/2500
+row=I.load(53); box,roots,theta,k,tree,params=I.setup(row,caps=d['caps'],rhos=d['rhos'])
+print('root status per window:',[('ok' if r[0]!='FAIL' else 'FAIL') for r in roots],flush=True)
+for w in sys.argv[1:]:
+    t0=time.time()
+    out=LO.run(53,w,R,caps_int=d['caps'],rhos_int=d['rhos'],nmark=201,nlag=450,fine=(1001,1000))
+    s=I.slack(w,out['leaf'],roots,theta,box,k) if out['fine']>0 else None
+    print('RESULT R=6091/2500 rect53 leaf %s (n=%d): float coarse %.3e fine %.3e | exact integer slack %s (units 1e-9) | %.0fs'%(w,len(w),out['coarse'],out['fine'],s,time.time()-t0),flush=True)
+    json.dump(dict(word=w,leaf=out['leaf'],exact_slack=s,coarse=out['coarse'],fine=out['fine']),open('/home/claude/w23/data/leaf53-R6091_2500-%s.json'%w,'w'))

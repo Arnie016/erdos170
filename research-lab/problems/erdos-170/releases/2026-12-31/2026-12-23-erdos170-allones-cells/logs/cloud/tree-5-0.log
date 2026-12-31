@@ -1,0 +1,27 @@
+cell-5-0.json: 21 windows, 25 other leaves (10s)
+  1000                   centre-cell coefficients slack   2375680 e-9 PASS 0s
+  1010                   centre-cell coefficients slack  12451840 e-9 PASS 0s
+  1011                   centre-cell coefficients slack  11468800 e-9 PASS 0s
+  1100                   centre-cell coefficients slack   4046848 e-9 PASS 0s
+  1101                   centre-cell coefficients slack   3899392 e-9 PASS 0s
+  1110                   centre-cell coefficients slack   6062080 e-9 PASS 0s
+  10010                  centre-cell coefficients slack   2301952 e-9 PASS 0s
+  10011                  centre-cell coefficients slack   2203648 e-9 PASS 0s
+  11110                  centre-cell coefficients slack   6258688 e-9 PASS 0s
+  111110                 centre-cell coefficients slack   5668864 e-9 PASS 0s
+  1111110                centre-cell coefficients slack   4931584 e-9 PASS 0s
+  11111110               centre-cell coefficients slack   4341760 e-9 PASS 0s
+  111111110              centre-cell coefficients slack   3801088 e-9 PASS 0s
+  1111111110             centre-cell coefficients slack   3309568 e-9 PASS 0s
+  11111111110            centre-cell coefficients slack   2916352 e-9 PASS 0s
+  111111111110           centre-cell coefficients slack   2621440 e-9 PASS 0s
+  1111111111110          centre-cell coefficients slack   2326528 e-9 PASS 0s
+  11111111111110         centre-cell coefficients slack   2031616 e-9 PASS 0s
+  111111111111110        centre-cell coefficients slack   1761280 e-9 PASS 0s
+  1111111111111110       centre-cell coefficients slack   1540096 e-9 PASS 0s
+  11111111111111110      centre-cell coefficients slack   1318912 e-9 PASS 0s
+  111111111111111110     centre-cell coefficients slack   1146880 e-9 PASS 0s
+  1111111111111111110    centre-cell coefficients slack    987136 e-9 PASS 1s
+  11111111111111111110   centre-cell coefficients slack    815104 e-9 PASS 1s
+  111111111111111111110  centre-cell coefficients slack    643072 e-9 PASS 1s
+DONE WHOLE_TREE 25 of 25 other leaves pass, 14s

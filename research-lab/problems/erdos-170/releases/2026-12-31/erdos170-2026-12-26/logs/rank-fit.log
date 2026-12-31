@@ -1,0 +1,8 @@
+starting 0 margin (np.float64(5.531616647265681e-05), np.float64(5.533161504413463e-05))
+gauge 0 n 121 fine -5.722621950154336e-05
+gauge 1 n 136 fine 3.1418959085008585e-05
+gauge 2 n 140 fine 4.3794271571092214e-05
+gauge 3 n 142 fine 4.792090806641176e-05
+EXACT PASS 0 2062 11980
+starting 45 margin (np.float64(0.0), np.float64(1.0))
+starting 15 margin (np.float64(0.0), np.float64(1.0))

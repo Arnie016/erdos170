@@ -1,0 +1,7 @@
+area, span, 12 variance 189/10000 7557/100000 11430717/2000000000
+band 1 bounds 2250000000/456650205011 50000/8982009
+band 5 bounds 810000000/456650205011 2000/998001
+outer max price integer part 85198262038122654015610780120654055747622402158
+total max price integer part 85198262033472800831272214114225157657856368690
+PASS all single gaps of ratio three miss one band, two-gap linear charge <.008 vs .015
+PASS all 15 independent fractions and remaining row parameters

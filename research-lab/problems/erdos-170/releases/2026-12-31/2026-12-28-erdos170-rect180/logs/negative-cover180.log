@@ -1,0 +1,5 @@
+missing cell and 1-unit gap rejected
+missing all-ones prefix rejected
+nonnested child radius rejected
+4x margin and zero coefficients rejected
+6/6 negative controls PASS

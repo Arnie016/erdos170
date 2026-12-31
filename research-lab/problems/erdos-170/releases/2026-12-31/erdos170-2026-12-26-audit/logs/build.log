@@ -1,0 +1,3 @@
+Apple clang version 21.0.0 (clang-2100.5.3.3)
+flags ['-std=c++17', '-O3', '-fPIC', '-fsanitize=signed-integer-overflow', '-fsanitize-trap=signed-integer-overflow', '-dynamiclib'] source sha256 bae9f9f21b67011a913afa4c1136c627ec51d53b05aa9715803dcab816ea0085
+binary sha256 f9366afed08beb31306cdd5133ed1fdcc5f11a08d26686f0342754b7956995b3

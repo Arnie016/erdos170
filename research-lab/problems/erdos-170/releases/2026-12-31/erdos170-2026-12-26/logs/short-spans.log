@@ -1,0 +1,2 @@
+PASS short spans 1..500 at R = 6091/2500: loss 12749/5597500 = 0.002277624 < ceiling 23/10000; least spare 19455923/250000000 at N = 500
+PASS smoothing constants for N >= 501 (unchanged)

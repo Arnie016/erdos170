@@ -1,0 +1,49 @@
+175 {'pass': 14, 'rejected': 1} [0.447, 5.034, 4.504]
+rect 175 windows 10 of 10 features none
+word 1111111111 Y 0.424525018
+  bootstrap (optimistic polygon) margin 1.8363e-04
+  round 0: marks 121, coarse margin 1.7950e-04, pool margin (exact norms) -8.5588e-05
+  round 1: marks 131, coarse margin 1.5974e-04, pool margin (exact norms) 1.1214e-04
+  round 2: marks 136, coarse margin 1.5766e-04, pool margin (exact norms) 1.4225e-04
+  round 3: marks 137, coarse margin 1.5725e-04, pool margin (exact norms) 1.4975e-04
+20:36:14 1111111111 pass 0.0001497470292269992
+152 {'pass': 19, 'rejected': 2} [0.862, 9.104, 2.341]
+rect 152 windows 16 of 16 features none
+word 1111111111111111 Y 0.187969071
+  bootstrap (optimistic polygon) margin 3.1440e-04
+  round 0: marks 121, coarse margin 3.1105e-04, pool margin (exact norms) 2.6294e-04
+  round 1: marks 124, coarse margin 3.0669e-04, pool margin (exact norms) 2.9721e-04
+  round 2: marks 125, coarse margin 3.0670e-04, pool margin (exact norms) 3.0214e-04
+20:36:46 1111111111111111 pass 0.0003021378855953263
+word 1111111111111110 Y 0.153692138
+  bootstrap (optimistic polygon) margin 2.5051e-03
+  round 0: marks 121, coarse margin 2.4790e-03, pool margin (exact norms) -2.9783e-04
+  round 1: marks 135, coarse margin 2.0146e-03, pool margin (exact norms) 1.3119e-03
+  round 2: marks 147, coarse margin 1.8814e-03, pool margin (exact norms) 1.7032e-03
+  round 3: marks 152, coarse margin 1.8610e-03, pool margin (exact norms) 1.8117e-03
+20:36:56 1111111111111110 pass 0.001811667680875326
+173 {'pass': 15, 'rejected': 1} [0.59, 5.239, 1.558]
+rect 173 windows 11 of 11 features none
+word 11111111111 Y 0.583296381
+  bootstrap (optimistic polygon) margin 8.1059e-05
+  round 0: marks 121, coarse margin 7.7372e-05, pool margin (exact norms) -1.4953e-04
+  round 1: marks 132, coarse margin 7.2842e-05, pool margin (exact norms) 2.1940e-05
+  round 2: marks 142, coarse margin 7.0906e-05, pool margin (exact norms) 5.6793e-05
+  round 3: marks 144, coarse margin 7.0779e-05, pool margin (exact norms) 6.3864e-05
+20:37:16 11111111111 pass 6.386409413851694e-05
+68 {'pass': 15, 'rejected': 2} [0.588, 5.183, 0.677]
+rect 68 windows 12 of 12 features none
+word 111111111111 Y 0.678578485
+  bootstrap (optimistic polygon) margin 1.1333e-05
+  round 0: marks 121, coarse margin 8.7612e-06, pool margin (exact norms) -1.7363e-04
+  round 1: marks 133, coarse margin 0.0000e+00, pool margin (exact norms) 0.0000e+00
+20:37:25 111111111111 no_candidate 0.0
+word 111111111110 Y 0.466915153
+  bootstrap (optimistic polygon) margin 2.2478e-03
+  round 0: marks 121, coarse margin 2.2125e-03, pool margin (exact norms) 5.2271e-04
+  round 1: marks 132, coarse margin 1.9807e-03, pool margin (exact norms) 1.6354e-03
+  round 2: marks 139, coarse margin 1.9212e-03, pool margin (exact norms) 1.7445e-03
+  round 3: marks 143, coarse margin 1.8960e-03, pool margin (exact norms) 1.8509e-03
+20:37:36 111111111110 pass 0.0018508990945460535
+170 {'pass': 15, 'blocked': 4} [0.649, 6.79, 0.769]
+107 {'pass': 23, 'rejected': 3, 'blocked': 2} [1.335, 11.657, 22.354]

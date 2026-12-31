@@ -1,0 +1,9 @@
+cell-6-4-h137-56818932-113745658.json WHOLE TREE OK
+6-4-h137-56818932-113745658 untouched accepted as expected
+cell-6-4-h137-56818932-113745658.json BAD
+6-4-h137-56818932-113745658 one leaf removed rejected as expected
+cell-6-4-h137-56818932-113745658.json BAD
+6-4-h137-56818932-113745658 overlapping prefix added rejected as expected
+cell-6-4-h137-56818932-113745658.json BAD
+6-4-h137-56818932-113745658 slack of one leaf raised 50 times rejected as expected
+unexpected outcomes 0

@@ -1,0 +1,22 @@
+cell-0-6.json OK 19s
+cell-1-3.json OK 38s
+cell-1-7.json OK 56s
+cell-2-2.json OK 69s
+cell-2-6.json OK 84s
+cell-3-0.json OK 103s
+cell-3-4.json OK 119s
+cell-3-8.json OK 132s
+cell-4-2.json OK 147s
+cell-4-6.json OK 161s
+cell-5-0.json OK 174s
+cell-5-4-h137--106895-57801742.json OK 189s
+cell-5-7.json OK 205s
+cell-6-2.json OK 219s
+cell-6-4-h137-56818932-113745658.json OK 232s
+cell-7-0.json OK 246s
+cell-7-4.json OK 265s
+cell-8-1.json OK 283s
+cell-8-5.json OK 304s
+cell-9-3-h137-70000000-82368000.json OK 322s
+pieces checked 20 bad 0
+cells with a whole all-ones certificate 74 partly covered 0 [] uncovered 0 []

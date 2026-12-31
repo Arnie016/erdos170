@@ -1,0 +1,16 @@
+start recorded-177 python
+disks recorded-177 10 821 2.54
+companions recorded-177 15 1635 15.02
+pure-integer full sweep recorded-177 18342712 61.89
+start recorded-045 python
+disks recorded-045 16 1313 3.77
+companions recorded-045 20 3301 49.18
+pure-integer full sweep recorded-045 17456898 85.6
+start recorded-072 python
+disks recorded-072 27 2215 7.14
+companions recorded-072 31 10239 175.95
+pure-integer full sweep recorded-072 36641378 222.87
+start recorded-wide072 python
+disks recorded-wide072 27 2215 5.21
+companions recorded-wide072 31 11556 223.44
+pure-integer full sweep recorded-wide072 39864077 329.94

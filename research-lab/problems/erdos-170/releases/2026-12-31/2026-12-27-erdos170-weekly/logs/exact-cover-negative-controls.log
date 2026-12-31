@@ -1,0 +1,7 @@
+REJECT one tile omitted
+REJECT outer bound tightened one unit
+REJECT negative multiplier
+REJECT fake positive exclusion
+REJECT wrong cell edge
+REJECT incorrect source hash
+REJECT third moment bound tightened one unit

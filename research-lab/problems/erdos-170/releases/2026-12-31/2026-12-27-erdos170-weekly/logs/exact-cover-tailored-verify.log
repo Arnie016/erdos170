@@ -1,0 +1,7 @@
+LITERAL INTEGER REPLAY PASS: ranges and all 100 cells; no packed arithmetic.
+CENTER CELL (4,4) equals saved 26-leaf certificate bounds exactly; numeric leaf replay not performed here.
+Conditional h137 range count: 75
+
+real	0m1.134s
+user	0m0.748s
+sys	0m0.020s

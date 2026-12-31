@@ -1,0 +1,16 @@
+start fresh-177 python
+disks fresh-177 10 821 1.71
+companions fresh-177 15 1635 13.91
+pure-integer full sweep fresh-177 18342712 60.49
+start fresh-045 python
+disks fresh-045 16 1313 3.39
+companions fresh-045 20 3301 41.38
+pure-integer full sweep fresh-045 17456898 75.53
+start fresh-072 python
+disks fresh-072 27 2215 5.07
+companions fresh-072 31 10239 184.1
+pure-integer full sweep fresh-072 36641378 227.98
+start fresh-wide072 python
+disks fresh-wide072 27 2215 4.08
+companions fresh-wide072 31 11556 158.76
+pure-integer full sweep fresh-wide072 39864077 212.4

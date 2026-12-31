@@ -1,0 +1,5 @@
+54 disks, 27 nested pairs, 243 centers. Boundary margin > 0.000203833938
+outer curvature upper in units of 1e-32 52867397927715361261233409405556 derivative > 0.382595523729
+center residual upper in units of 1e-32 27932169625720090132 inner clearance > 0.000606980027
+max step in units of 1e-32 439813888532538717202129954888 enlarged tube radius 3/100000; perturbation 6/1000000
+PASS root constants and all closed intervals

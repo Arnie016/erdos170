@@ -1,0 +1,7 @@
+Run from this folder on Mac: python3 -B rect53_structure_independent.py; python3 -B shell_audit.py; python3 -B fixture.py.
+Dependencies: existing sibling runs 2026-12-23-erdos170-{weekly,weekly-b,exact-cover,allones-cells}; the independent structural checker uses original Bernstein control generator. See scripts for actual paths. For root integer replay:
+cd ../2026-12-23-erdos170-allones-cells/programs
+PY="$HOME/.local/share/mise/installs/python/3.14.3/bin/python3"
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 "$PY" -B tree_piece.py ../cells/cell-5-3.json --verify ../trees/tree-5-3.json
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 "$PY" -B tree_piece.py ../cells/cell-6-4-h137-56818932-113745658.json --verify ../trees/tree-6-4-h137-56818932-113745658.json
+Lean: from ../2026-11-30-erdos170-public-comparator/clean-replay (HEAD 52f50fbbce0503d5d1af4abc076ee1d17593d467; pinned toolchain leanprover/lean4:v4.31.0), lake env lean "$HOME/Documents/ChatGPT/math breakthroughs/runs/2026-12-27-erdos170-recovered-certificate/ResidueFourKernel.lean".

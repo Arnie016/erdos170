@@ -1,0 +1,16 @@
+start fresh-177 native
+disks fresh-177 10 821 0.82
+companions fresh-177 15 1635 1.86
+PASS fresh-177 prefixes 16 joint 15320 least [28799967288562944041, 639, 2446] planes 7496 seconds 5.98 5c0e43c5e4531e426d8205df17bea90defaf8ae347caff5df1e913c0d356ac8b
+start fresh-045 native
+disks fresh-045 16 1313 0.47
+companions fresh-045 20 3301 2.97
+PASS fresh-045 prefixes 21 joint 10635 least [14309602205450231255, 829, 2446] planes 7134 seconds 5.52 979b29e4c0b2dce2019cb2a4e6441faac80d2482f5a72c4a4274b1ed0f9bc692
+start fresh-072 native
+disks fresh-072 27 2215 0.93
+companions fresh-072 31 10239 11.97
+PASS fresh-072 prefixes 32 joint 11753 least [590315094224886472, 2320, 257] planes 14974 seconds 15.09 e9607ae6e78da9596511f3e19fb8f12ac76b3bc973ed3fad94ca3f3cd70aaa0e
+start fresh-wide072 native
+disks fresh-wide072 27 2215 0.86
+companions fresh-wide072 31 11556 12.75
+PASS fresh-wide072 prefixes 32 joint 794 least [205437794727206791, 1641, 162] planes 16291 seconds 16.29 a23b5514701df5cd6819033cc271c2dc91f55abb41333562a0e055918693913b

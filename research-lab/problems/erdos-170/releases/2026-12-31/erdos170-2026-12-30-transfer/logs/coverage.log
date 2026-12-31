@@ -1,0 +1,7 @@
+padded boxes 182 empty [63, 172, 178, 179, 180, 181] nontrivial clipping [3, 64, 68, 72, 107, 148, 152, 170, 171, 173, 175, 176, 177]
+inherited labels {'pass': 15, 'leaf': 32, 'window': 128, 'prior': 1, 'cut': 6}
+public prefixes 4684 first-sign-fixed words 3285660672
+private partial 32 67108864
+private restricted 32 67108864
+rejected one-unit gap, missing word, overlapping ancestor, duplicate
+PASS source literals for 182 regions and case 71 signs; no branch positivity inferred

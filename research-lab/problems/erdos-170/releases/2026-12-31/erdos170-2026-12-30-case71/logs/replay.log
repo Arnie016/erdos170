@@ -1,0 +1,20 @@
+Readback of saved checks and inputs. Serial in-memory execution of checks/replay.cjs using a local text map for file reads and the selected name as argv[2]. All 19 full logs compared byte for byte. Each line below includes the last line from the corresponding successful comparison.
+weighted PASS PASS sum-norm distance to B strictly greater than 1/3400 under the same hypotheses
+C PASS PASS 17 equations impossible for C. Strict lower > 0.005299748322
+pair PASS PASS opposite signed-row outcomes at distance <=2e-47. Both direct two-gap excesses <.008.
+row PASS PASS second archived generator matches entire saved row
+aux PASS PASS diameter, center error, control-neighborhood allowance and 850 strict comparisons to rational cutoffs
+windows PASS PASS root constants and all closed intervals
+separate PASS PASS 16 equations impossible throughout the specified family, worst > 0.001141130769
+feasible PASS PASS positive auxiliary measure for the first 15 zeros and the prescribed mean at s=0.134
+feasibleB PASS PASS positive auxiliary measure for the first 17 zeros and the prescribed mean at s=0.11545
+separateB PASS PASS 18 equations impossible for B. Strict lower > 0.003474972583
+free PASS PASS positive auxiliary measure for the first 27 freely placed points inside the nested disks and the prescribed mean at s=0.11545
+sides PASS C- upper averaged residual > 0.000103417994
+projection PASS PASS projection norm 26, pointwise price error <1e-10, uniform transform derivative of V <.08
+near-windows PASS PASS root constants and all closed intervals
+near-separate PASS PASS 16 equations impossible throughout the specified family, worst > 0.000677126848
+near-B PASS PASS 18 equations impossible for B. Strict lower > 0.002676391601
+cross PASS PASS every admissible all-ones 27-root candidate with star <=.186 has at least one |G(zB)| > .00036, gap > 0.005929599917
+bernstein PASS PASS independent Bernstein subdivision at 12 fixed parameter nodes
+stability PASS PASS all template moment endpoints, tail and mass, charge >10^40, 1e-41 mixing, root and averaged-residual budgets

@@ -1,0 +1,6 @@
+witness: 97 (mark, law) pairs on 67 marks; R = 6091/2500; all-ones prefix with 20 windows; features paper
+(a) laws inside rectangle 53: max violation -9.9999e-8 (negative = strictly inside)
+(b) max over 81 blocks of |sum pi Gamma| - sum pi cost = 4.5156e-14 (block ('c', 6))
+    theta block: |sum pi e^{i theta x}| = 0.0158893966 <= sum pi D sqrt(sigma) = 0.0158893966
+=> every separator of this family has margin <= 4.5156e-14 x (sum of coefficient norms)
+PASS

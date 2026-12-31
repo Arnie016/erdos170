@@ -1,0 +1,12 @@
+  iter  0 master tau=5.6598e-03  true worst=-3.0806e-01  added 313 rows=2570
+  iter  1 master tau=8.1867e-05  true worst=-3.4163e-03  added 205 rows=2883
+  iter  2 master tau=4.5065e-05  true worst=-2.9731e-03  added 184 rows=3088
+  iter  3 master tau=3.3220e-05  true worst=-9.1312e-05  added 91 rows=3272
+  iter  4 master tau=3.1661e-05  true worst=1.4823e-05  added 58 rows=3363
+  iter  5 master tau=3.1136e-05  true worst=2.7658e-05  added 18 rows=3421
+  iter  6 master tau=3.1047e-05  true worst=3.0201e-05  added 7 rows=3439
+  iter  7 master tau=3.1027e-05  true worst=3.0826e-05  added 1 rows=3446
+  iter  8 master tau=3.1024e-05  true worst=3.0929e-05  added 0 rows=3447
+RESULT R=1949/800 stored windows, all-ones n=21 feats [0, 6, 14]: LP coarse 3.093e-05 fine -3.100e-05 (49s)
+  iter  0 master tau=-0.0000e+00  true worst=0.0000e+00  added 0 rows=1044
+RESULT R=1949/800 stored windows, all-ones n=21 feats []: LP coarse 0.000e+00 fine 0.000e+00 (16s)

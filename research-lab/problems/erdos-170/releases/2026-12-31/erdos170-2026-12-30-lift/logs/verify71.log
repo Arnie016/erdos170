@@ -1,0 +1,19 @@
+independent bound on control rounding in scaled units 25 1.0
+independent bound on control rounding in scaled units 57 1.0
+restricted 82675782 82705580 cell mode False negative columns 0 least column 246 group 5 slack 8.992579514265266e-13
+splits (cell,leaves,max depth) [] total leaves 144
+scales W [138973468, 128889166, 122390271, 123636951, 123661134, 123528613, 123420357, 126826306, 125635695, 125689955]
+certified corrected expectation lower bound 1/100000000000000
+upper 185904534 185819720 cell mode False negative columns 0 least column 204 group 4 slack 3.5558868248043707e-13
+splits (cell,leaves,max depth) [] total leaves 144
+scales W [27539188, 26926641, 27138203, 27040379, 27070273, 26980231, 27140561, 31681220, 33015795, 30470239]
+certified corrected expectation lower bound 1/100000000000000
+restricted 82675782 82706361 cell mode True negative columns 13 least column 143 group 2 slack -5.668763923464832e-09
+splits (cell,leaves,max depth) [(8, 6, 5), (14, 3, 2), (17, 5, 4)] total leaves 155
+scales W [138972796, 128888552, 122389694, 123636367, 123660550, 123528029, 123419774, 126825704, 125635099, 125689359]
+certified corrected expectation lower bound 1/100000000000000
+upper 185904534 185819248 cell mode True negative columns 14 least column 45 group 0 slack -3.3611986145003333e-09
+splits (cell,leaves,max depth) [(2, 3, 2), (12, 4, 3), (17, 6, 5)] total leaves 154
+scales W [27539223, 26926675, 27138237, 27040413, 27070308, 26980265, 27140595, 31681263, 33015841, 30470280]
+certified corrected expectation lower bound 1/100000000000000
+PASS conditional bands; uses the previous all-ones and companion implications

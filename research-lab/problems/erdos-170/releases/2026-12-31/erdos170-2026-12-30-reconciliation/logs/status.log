@@ -1,0 +1,15 @@
+hashes joint 151 57c30e8636904905af5c2c49d7cf487b3ec36b31edd74abc828bab764b3c8795
+hashes 2026-12-27-erdos170-recovered-certificate 13 8d3a01d0aac780174cdd639ade834c46eeb3490931496a626a48ade0d808651f
+hashes 2026-12-27-erdos170-weekly 156 28974054ae96ed84032fb4a4a5b2eb1d6120ac9b317b512a2d59b3cc0078d36a
+hashes 2026-12-28-erdos170-rect180 62 ae5ee3067c1ce6ac8299833751628d378be6ae8adb29e268f3f129b0361d179b
+atlas Counter({'window': 128, 'leaf': 32, 'pass': 15, 'cut': 6, 'prior': 1})
+pass [(0, 'rank'), (10, 'refit'), (13, 'refit'), (45, 'joint'), (64, 'clipped'), (67, 'clipped'), (68, 'clipped'), (69, 'refit'), (72, 'joint'), (148, 'clipped'), (152, 'clipped'), (171, 'clipped'), (173, 'clipped'), (175, 'clipped'), (177, 'joint')]
+cut [(63, 'direct'), (172, 'direct'), (178, 'direct'), (179, 'direct'), (180, 'direct'), (181, 'direct')]
+prior [(53, 'subdivision')]
+prefix cover 15 partial 27 32 67108864
+prefix cover 70 partial 27 32 67108864
+prefix cover 71 partial 27 32 67108864
+prefix cover 71 restricted 27 32 67108864
+prefix cover 74 partial 27 32 67108864
+prefix cover 75 partial 27 32 67108864
+All counts are local. Prefix coverage alone gives no positivity conclusion.

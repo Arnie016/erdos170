@@ -1,0 +1,85 @@
+receipt match joint PASS cell 0 vertices 16 pairs 120 leaves 3 depth 2 strict margin in 1e-32 273875444222383305158911692345
+receipt match mark PASS cell 0 mark settings 16 leaves 4105 depth 2
+receipt match joint PASS cell 1 vertices 10 pairs 45 leaves 1 depth 0 strict margin in 1e-32 4031722598621587894863537006643
+receipt match mark PASS cell 1 mark settings 10 leaves 2563 depth 2
+receipt match joint PASS cell 2 vertices 10 pairs 45 leaves 1 depth 0 strict margin in 1e-32 2155320869683953229961989466656
+receipt match mark PASS cell 2 mark settings 10 leaves 2563 depth 1
+receipt match joint PASS cell 3 vertices 6 pairs 15 leaves 1 depth 0 strict margin in 1e-32 3648209674946544995558196605419
+receipt match mark PASS cell 3 mark settings 6 leaves 1537 depth 1
+receipt match band PASS band 0 chunk 0 minimum margin 1155740761155381484239566311533 max K 86956043592072358189873382367 max center residual 26281594319979904903 in 1e-32
+receipt match bandMark PASS band 0 chunk 0 mark settings 8 leaves 2050 depth 2
+receipt match band PASS band 0 chunk 1 minimum margin 1493903178215129844177096856456 max K 88505113742831771047477111851 max center residual 27910186312527546437 in 1e-32
+receipt match bandMark PASS band 0 chunk 1 mark settings 8 leaves 2049 depth 1
+receipt match band PASS band 0 chunk 2 minimum margin 1330555725251636180310225988305 max K 135604074544104994157807287342 max center residual 30437100716066896769 in 1e-32
+receipt match bandMark PASS band 0 chunk 2 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 3 minimum margin 1157448026024780527130748525957 max K 178591250440211280004110394609 max center residual 31045714680129365642 in 1e-32
+receipt match bandMark PASS band 0 chunk 3 mark settings 8 leaves 2050 depth 2
+receipt match band PASS band 0 chunk 4 minimum margin 942227774098509868543852984200 max K 171523786171017537801894056467 max center residual 30315222248896675375 in 1e-32
+receipt match bandMark PASS band 0 chunk 4 mark settings 8 leaves 2051 depth 2
+receipt match band PASS band 0 chunk 5 minimum margin 752232118973327805079195338424 max K 153453177980171241470116423801 max center residual 26991904341857763779 in 1e-32
+receipt match bandMark PASS band 0 chunk 5 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 6 minimum margin 939824788515506570461197898047 max K 150591604517594750284976922559 max center residual 29443559567416436954 in 1e-32
+receipt match bandMark PASS band 0 chunk 6 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 7 minimum margin 802371006676582183762095246815 max K 216303070644554681538042919709 max center residual 29870083695898811459 in 1e-32
+receipt match bandMark PASS band 0 chunk 7 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 8 minimum margin 853190949852706809665828250582 max K 261848169781181574574653384042 max center residual 29633044055580925080 in 1e-32
+receipt match bandMark PASS band 0 chunk 8 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 9 minimum margin 1061410586457769270246382173784 max K 258873162412537404272784936092 max center residual 28294386369030871775 in 1e-32
+receipt match bandMark PASS band 0 chunk 9 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 10 minimum margin 1085263355968523136724514251215 max K 263662662871406936439242112876 max center residual 27409149932093844490 in 1e-32
+receipt match bandMark PASS band 0 chunk 10 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 11 minimum margin 1167566574347159566994458124211 max K 221432662437454026931721663242 max center residual 28201677255085379053 in 1e-32
+receipt match bandMark PASS band 0 chunk 11 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 12 minimum margin 1365019754908841066608627225768 max K 198615734095624214620356808367 max center residual 27499298172862521257 in 1e-32
+receipt match bandMark PASS band 0 chunk 12 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 13 minimum margin 1266640092039394801791657150254 max K 187898824844288743771670843609 max center residual 28605726699386610759 in 1e-32
+receipt match bandMark PASS band 0 chunk 13 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 14 minimum margin 935823166671794050993279204245 max K 159347103278960381982014397376 max center residual 29852629699910860617 in 1e-32
+receipt match bandMark PASS band 0 chunk 14 mark settings 8 leaves 2050 depth 1
+receipt match band PASS band 0 chunk 15 minimum margin 724398088536231477865893685482 max K 146430493809828873308180012384 max center residual 29285119088028308717 in 1e-32
+receipt match bandMark PASS band 0 chunk 15 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 16 minimum margin 723816388752426336088507666317 max K 127833680641104816457316294067 max center residual 26072945748418992176 in 1e-32
+receipt match bandMark PASS band 0 chunk 16 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 17 minimum margin 914198166445994356591065302725 max K 112829106999175625681933550526 max center residual 27331079378612180966 in 1e-32
+receipt match bandMark PASS band 0 chunk 17 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 0 chunk 18 minimum margin 1155740761155381484239566313844 max K 86956043592072358189873382359 max center residual 26281594319979904903 in 1e-32
+receipt match bandMark PASS band 0 chunk 18 mark settings 8 leaves 2050 depth 2
+receipt match band PASS band 1 chunk 0 minimum margin 888793429959274068732295915753 max K 98234393592948522071534954076 max center residual 27238748135698160239 in 1e-32
+receipt match bandMark PASS band 1 chunk 0 mark settings 8 leaves 2052 depth 2
+receipt match band PASS band 1 chunk 1 minimum margin 1375951794433410432564404957935 max K 100096363076816815549193887934 max center residual 27910186312527546437 in 1e-32
+receipt match bandMark PASS band 1 chunk 1 mark settings 8 leaves 2049 depth 1
+receipt match band PASS band 1 chunk 2 minimum margin 1121558911408417166347796228148 max K 151467765470236291780897075776 max center residual 30437100716066896769 in 1e-32
+receipt match bandMark PASS band 1 chunk 2 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 1 chunk 3 minimum margin 851595364259068254890166555884 max K 202230860509316684648322582026 max center residual 31045714680129365642 in 1e-32
+receipt match bandMark PASS band 1 chunk 3 mark settings 8 leaves 2049 depth 1
+receipt match band PASS band 1 chunk 4 minimum margin 521084612407200656558457593173 max K 196962497040437922040844246451 max center residual 30315222248896675375 in 1e-32
+receipt match bandMark PASS band 1 chunk 4 mark settings 8 leaves 2051 depth 2
+receipt match band PASS band 1 chunk 5 minimum margin 330780938452176071242382373863 max K 175564688506669891442916838367 max center residual 29695376744537187300 in 1e-32
+receipt match bandMark PASS band 1 chunk 5 mark settings 8 leaves 2049 depth 1
+receipt match band PASS band 1 chunk 6 minimum margin 531431985348809263477707543752 max K 166945916424567354770414650301 max center residual 28559171906762282732 in 1e-32
+receipt match bandMark PASS band 1 chunk 6 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 1 chunk 7 minimum margin 362572242803807823743975791003 max K 239516464547895133219748639784 max center residual 29920424462229809751 in 1e-32
+receipt match bandMark PASS band 1 chunk 7 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 1 chunk 8 minimum margin 446637269105277389867347201261 max K 289787000199070629082398119192 max center residual 27110702683626627091 in 1e-32
+receipt match bandMark PASS band 1 chunk 8 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 1 chunk 9 minimum margin 741991548820640000478387841992 max K 284252054779696400836974664609 max center residual 27829809557379295872 in 1e-32
+receipt match bandMark PASS band 1 chunk 9 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 1 chunk 10 minimum margin 854680037051471798063738973727 max K 289372226646239151155239332001 max center residual 28041970330203261237 in 1e-32
+receipt match bandMark PASS band 1 chunk 10 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 1 chunk 11 minimum margin 958699615830964441033931227586 max K 242941961905349809613675964092 max center residual 28201677255085379053 in 1e-32
+receipt match bandMark PASS band 1 chunk 11 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 1 chunk 12 minimum margin 1198092063304145994744662363548 max K 217424995503989599269018389134 max center residual 27499298172862521257 in 1e-32
+receipt match bandMark PASS band 1 chunk 12 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 1 chunk 13 minimum margin 1033192690681942999607060589652 max K 205586298799362483826026540534 max center residual 30065922570245537038 in 1e-32
+receipt match bandMark PASS band 1 chunk 13 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 1 chunk 14 minimum margin 636359322116371498778763510594 max K 174161256174853241877929588676 max center residual 28320642648075625899 in 1e-32
+receipt match bandMark PASS band 1 chunk 14 mark settings 8 leaves 2049 depth 1
+receipt match band PASS band 1 chunk 15 minimum margin 293704950212706828431624212167 max K 162399612715121389068670333992 max center residual 29285119088028308717 in 1e-32
+receipt match bandMark PASS band 1 chunk 15 mark settings 8 leaves 2049 depth 1
+receipt match band PASS band 1 chunk 16 minimum margin 293942480335661237166947770414 max K 143739838780518572198448406284 max center residual 27846382170759633529 in 1e-32
+receipt match bandMark PASS band 1 chunk 16 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 1 chunk 17 minimum margin 551186632203059704900469325057 max K 126711996118798102633846028726 max center residual 27331079378612180966 in 1e-32
+receipt match bandMark PASS band 1 chunk 17 mark settings 8 leaves 2048 depth 0
+receipt match band PASS band 1 chunk 18 minimum margin 888793429959274068732295919388 max K 98234393592948522071534954059 max center residual 27238748135698160239 in 1e-32
+receipt match bandMark PASS band 1 chunk 18 mark settings 8 leaves 2052 depth 2
+receipt match X PASS 18 equations impossible for X. Strict lower > 0.001409069874

@@ -1,0 +1,3 @@
+cell 0 1 windows 9 elapsed 3.2306580543518066
+cell 0 1 features [] coarse 0.0 fine 0.0 exact slack None elapsed 4.5881640911102295
+cell 0 1 features [0, 4, 7] coarse 5.769561399895527e-05 fine 4.097170633921032e-05 exact slack 24291 elapsed 36.24504113197327

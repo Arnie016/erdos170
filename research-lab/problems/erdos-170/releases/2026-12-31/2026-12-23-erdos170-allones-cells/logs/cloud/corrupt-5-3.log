@@ -1,0 +1,6 @@
+cell-5-3.json untouched accepted as expected
+cell-5-3.json slack raised past the float margin rejected as expected
+cell-5-3.json cap of window 5 cut by 20% rejected as expected
+cell-5-3.json sign of the cost multiplier flipped rejected as expected
+cell-5-3.json cell made wider by 0.12 in E h42 rejected as expected
+unexpected outcomes 0

@@ -1,0 +1,19 @@
+3.15.3 (main, Dec  8 2026, 12:07:03) [Clang 21.0.0 (clang-2100.4.1.1)]
+Checking guard.py --audit-files
+  returned cleanly in 0.26s
+  matched 598 pinned files
+Checking verify.py --project --runs
+  returned cleanly in 0.82s
+Checking verify.py
+  returned cleanly in 2.63s
+Checking check_logic.py
+  returned cleanly in 3.75s
+Checking metrics.py
+  returned cleanly in 0.11s
+Checking witness.py
+  returned cleanly in 1.36s
+PASS integrity, tiling, Fourier cuts, scalar, structural and pivotal witness checks
+Checking guard.py --audit-files
+  returned cleanly in 0.32s
+  matched 598 pinned files
+PASS quick offline replay in 9.39s

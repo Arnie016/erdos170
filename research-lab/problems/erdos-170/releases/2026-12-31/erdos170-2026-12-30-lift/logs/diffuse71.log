@@ -1,0 +1,7 @@
+82720000 180000000 lower least lower bound 9.818285118905451e-06 group 3 at 82720000
+82720000 180000000 restricted least lower bound 7.889910632818331e-10 group 4 at 82720000
+82720000 180000000 upper least lower bound 6.076422652340391e-06 group 4 at 180000000
+100000000 185808000 lower least lower bound 1.5807005820678706e-05 group 5 at 100000000
+100000000 185808000 restricted least lower bound 2.6986510222146876e-05 group 5 at 100000000
+100000000 185808000 upper least lower bound 9.817527671717787e-10 group 5 at 185808000
+PASS joint residual countermodel for the union, conditional on the written interpolation

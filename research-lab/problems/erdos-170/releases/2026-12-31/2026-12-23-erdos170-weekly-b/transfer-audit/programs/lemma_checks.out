@@ -1,0 +1,53 @@
+E1  Lemma 2.1 (window masses), exact rationals
+    delta_0 + Leb[0,1]  (M=2)                     floor lambda=1  min LHS/RHS=1.081667  OK
+    Wichmann limit x sqrt(12) (M=6, floor 12)     floor lambda=12  min LHS/RHS=1.038865  OK
+E2  Lemma 2.2: deletion rule gives a matching of size exactly Z - C
+    2000 random instances: disjointness and |matching| = Z - C  OK
+    Monte Carlo q=13 D=2 n=8788: mean pairs per row ['84.72', '84.58', '82.37', '60.06', '23.11'] (need >= q+delta=14.625)
+    Monte Carlo row failure rate 0.0040 ; proof's bound R/q = 4096.0 (vacuous at this q, as expected: the proof takes q > K R / s0)
+E3  Lemma 3.1 (simultaneous projection), exact brute force
+    q=3 |B|=12 |J|=2 h=3 |G|=q^7=2187 fibre=q^h=27  s<=|B|/sqrt(nq)=2.0000
+      mean missing fraction in J-rows over 200 random T: all pairs 0.0371 ; designated regular edges only 0.4067  (exact P(edge irregular)=0.4397 < 1/(q-1)=0.5000 ; Lemma 3.1 bound 0.8148); all-edges-regular in 3/200 trials
+    q=5 |B|=14 |J|=2 h=3 |G|=q^7=78125 fibre=q^h=125  s<=|B|/sqrt(nq)=1.6733
+      mean missing fraction in J-rows over 12 random T: all pairs 0.0598 ; designated regular edges only 0.2533  (exact P(edge irregular)=0.2397 < 1/(q-1)=0.2500 ; Lemma 3.1 bound 0.3480); all-edges-regular in 0/12 trials
+E4  Lemma 4.1 (cyclic digits) and Lemma 4.2 (common carry), exact
+    Lemma 4.1 verified for all primes 3..61 (S-S = Z/u(u-1), size bound); |S|/sqrt(b) at u=61: 1.455
+    Lemma 4.2  u= 5 a0=1: v=    20 |P|=   10 |P|/sqrt(v)=2.236  unsynchronised residues 3/20 = 0.150  (bound (23/24)^a0 = 0.958)
+    Lemma 4.2  u= 5 a0=2: v=   400 |P|=  100 |P|/sqrt(v)=5.000  unsynchronised residues 9/400 = 0.022  (bound (23/24)^a0 = 0.918)
+    Lemma 4.2  u= 7 a0=1: v=    42 |P|=   13 |P|/sqrt(v)=2.006  unsynchronised residues 7/42 = 0.167  (bound (23/24)^a0 = 0.958)
+    Lemma 4.2  u= 7 a0=2: v=  1764 |P|=  169 |P|/sqrt(v)=4.024  unsynchronised residues 49/1764 = 0.028  (bound (23/24)^a0 = 0.918)
+    Lemma 4.2  u=11 a0=1: v=   110 |P|=   22 |P|/sqrt(v)=2.098  unsynchronised residues 19/110 = 0.173  (bound (23/24)^a0 = 0.958)
+    Lemma 4.2  u=13 a0=1: v=   156 |P|=   23 |P|/sqrt(v)=1.841  unsynchronised residues 31/156 = 0.199  (bound (23/24)^a0 = 0.958)
+    Lemma 4.2  u=23 a0=1: v=   506 |P|=   38 |P|/sqrt(v)=1.689  unsynchronised residues 97/506 = 0.192  (bound (23/24)^a0 = 0.958)
+    Lemma 4.2  u=47 a0=1: v=  2162 |P|=   70 |P|/sqrt(v)=1.505  unsynchronised residues 509/2162 = 0.235  (bound (23/24)^a0 = 0.958)
+E5  Folding one cyclic coordinate (exact)
+    30 random cylinders in [n] x (Z/g x Z/h0): every predicted target is measured; new loss <= old loss + bad/v + 1/n  OK   (digits v=20, |P|=10, bad residues 0)
+E6  Completing exceptional bands (exact bitset): genuine complete restricted rulers
+    n'= 90 |S'|=22 e'=0.211 period v=  110  ->  N=   9899 |A|=  585  complete, 0 and N marks; |A|/sqrt(N+1)=5.879 <= (4.1) bound 8.814
+    n'=150 |S'|=28 e'=0.120 period v=  156  ->  N=  23399 |A|=  784  complete, 0 and N marks; |A|/sqrt(N+1)=5.125 <= (4.1) bound 7.190
+    n'=240 |S'|=36 e'=0.117 period v=  272  ->  N=  65279 |A|= 1328  complete, 0 and N marks; |A|/sqrt(N+1)=5.198 <= (4.1) bound 7.151
+    n'= 90 |S'|=22 e'=0.100 period v=  110  ->  N=   9899 |A|=  572  complete, 0 and N marks; |A|/sqrt(N+1)=5.749 <= (4.1) bound 7.621
+    n'=150 |S'|=28 e'=0.107 period v=  156  ->  N=  23399 |A|=  784  complete, 0 and N marks; |A|/sqrt(N+1)=5.125 <= (4.1) bound 7.024
+    n'=150 |S'|=27 e'=0.100 period v=  156  ->  N=  23399 |A|=  744  complete, 0 and N marks; |A|/sqrt(N+1)=4.864 <= (4.1) bound 6.787
+    n'= 90 |S'|=22 e'=0.222 period v=  110  ->  N=   9899 |A|=  587  complete, 0 and N marks; |A|/sqrt(N+1)=5.900 <= (4.1) bound 8.914
+    n'=240 |S'|=36 e'=0.100 period v=  272  ->  N=  65279 |A|= 1299  complete, 0 and N marks; |A|/sqrt(N+1)=5.084 <= (4.1) bound 6.938
+E7  Lemma 2.1 on the Chen-Gu atom+gap+polynomial profile (exact rationals)
+    raw mass M0 = 1.561018228470523 ; M0^2/gamma' = 2.436777913346 (paper: 2.436777913345...)
+    k= 200 t=10 n= 210: inequality holds for all 192 rows d<=k+1-t ; min LHS/RHS=1.100000 at d=191 (lag 0.9550)
+    k= 600 t=30 n= 630: inequality holds for all 572 rows d<=k+1-t ; min LHS/RHS=1.033333 at d=571 (lag 0.9517)
+    k=1500 t=50 n=1550: inequality holds for all 1452 rows d<=k+1-t ; min LHS/RHS=1.020000 at d=1451 (lag 0.9673)
+E8  Parameters forced by the proof of Theorem 1.1 (log10 scale)
+    beat Wichmann (cost < 3)     s0=1.159e-04 D=17253 q>1.07e+44 n=D^2 q^3~1e141  dim G~2n  => log10 log10 N >= 143
+    cost < M^2 + 1e-3            s0=4.070e-10 D=4913562140 q>3.74e+98 n=D^2 q^3~1e315  dim G~2n  => log10 log10 N >= 317
+E9  Theorem 5.1 (every span N): digit product of a seed plus tail repair, exact
+    seed span   6 ( 4 marks), N=   10007: prime u=  37, |A|=  317 complete; |A|^2/N=10.042 ; limit bound (k+2)^2/(s+1)=5.143
+    seed span   6 ( 4 marks), N=  123456: prime u= 131, |A|=  982 complete; |A|^2/N=7.811 ; limit bound (k+2)^2/(s+1)=5.143
+    seed span   6 ( 4 marks), N= 1000003: prime u= 373, |A|= 2609 complete; |A|^2/N=6.807 ; limit bound (k+2)^2/(s+1)=5.143
+    seed span 123 (19 marks), N=   10007: prime u=   7, |A|=  364 complete; |A|^2/N=13.240 ; limit bound (k+2)^2/(s+1)=3.556
+    seed span 123 (19 marks), N=  123456: prime u=  31, |A|= 1117 complete; |A|^2/N=10.106 ; limit bound (k+2)^2/(s+1)=3.556
+    seed span 123 (19 marks), N= 1000003: prime u=  89, |A|= 2732 complete; |A|^2/N=7.464 ; limit bound (k+2)^2/(s+1)=3.556
+ALL SELECTED CHECKS PASSED
+
+real	0m30.496s
+user	0m30.341s
+sys	0m0.028s

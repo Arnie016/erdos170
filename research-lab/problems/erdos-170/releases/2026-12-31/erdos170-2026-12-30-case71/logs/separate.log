@@ -1,0 +1,18 @@
+node 0 minimum y-index 6377 after interpolation and norm > 0.003592417139
+node 1 minimum y-index 6385 after interpolation and norm > 0.002764481585
+node 2 minimum y-index 6385 after interpolation and norm > 0.002302474117
+node 3 minimum y-index 6385 after interpolation and norm > 0.002056431096
+node 4 minimum y-index 6394 after interpolation and norm > 0.001962276006
+node 5 minimum y-index 6403 after interpolation and norm > 0.002016043127
+node 6 minimum y-index 6403 after interpolation and norm > 0.002242580616
+node 7 minimum y-index 6411 after interpolation and norm > 0.002519575877
+node 8 minimum y-index 6411 after interpolation and norm > 0.002950262730
+band 0 strict lower in units of 1e-32 168297672370346157659410887656
+band 1 strict lower in units of 1e-32 136329558321762401031729781153
+band 2 strict lower in units of 1e-32 124932893040018546213043487710
+band 3 strict lower in units of 1e-32 114113076941250577314683183570
+band 4 strict lower in units of 1e-32 122671969793854334712756786713
+band 5 strict lower in units of 1e-32 149484725366549410207816901708
+band 6 strict lower in units of 1e-32 168720099157434135436889242750
+band 7 strict lower in units of 1e-32 200599942418625389728380642263
+PASS 16 equations impossible throughout the specified family, worst > 0.001141130769

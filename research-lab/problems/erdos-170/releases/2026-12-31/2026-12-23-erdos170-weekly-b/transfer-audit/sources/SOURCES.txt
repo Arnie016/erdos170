@@ -1,0 +1,82 @@
+SOURCES for the transfer-theorem audit (all retrieved read-only; times in UTC, 22 Dec 2026)
+================================================================================================
+
+[P1] 'A transfer theorem and an effective series for the restricted sparse-ruler constant'
+     AIRR ARR-2026-3Y19VD63TP8SHBP5 v1 (landing page: v1 · 2026-12-03 22:00:11 UTC; Anonymous;
+     'Working paper - not yet screened ... Not peer reviewed'; PDF stamp line reads '13 Dec 2026',
+     manuscript date line '27 November 2026').
+     file airr_p1_v1.pdf           sha256 82b71d59880a073cdcd89f4086c5a52d6ae80025770662c35b768d9497ea9731
+          url https://airr.science/papers/ARR-2026-3Y19VD63TP8SHBP5/ARR-2026-3Y19VD63TP8SHBP5-v1.pdf
+          retrieved 2026-12-22T23:05:45Z (curl, HTTP 200)
+     file airr_p1_v1_page.html     sha256 ef0b14a4ca068aee0859498b333a764c9b0d43f1ca50ebee6d38e29447ba4a65
+          url https://airr.science/papers/ARR-2026-3Y19VD63TP8SHBP5/versions/v1/
+          retrieved 2026-12-22T23:05:45Z (curl, HTTP 200)
+     The landing page prints 'Canonical SHA-256 82b71d59880a073cdcd89f4086c5a52d6ae80025770662c35b768d9497ea9731',
+     which equals the hash of the downloaded PDF (164 pages).
+     derived: airr_p1_v1.txt (pdftotext -layout), airr_p1_v1_raw.txt (pdftotext -enc UTF-8 -raw -nopgbrk)
+          airr_p1_v1.txt           sha256 05e92e11d7fcc3e4cd25bf7c300e1995938284dbafa1965f8c029092c00ceb10
+          airr_p1_v1_raw.txt       sha256 f63b6ac8f3d50b7a14cffe2c432299bad5d51ec5a664d86b1b71e51958865262
+     derived: p1_embedded/  = the 50 source listings printed in Appendices B-D of the PDF, recovered
+          with my own extractor programs/extract_embedded.py (NOT the paper's awk script; nothing executed).
+          All 50 recovered files match the SHA-256 digests printed in the PDF. Key files:
+          p1_embedded/exact-constant/Transfer.lean             sha256 4b2dfb07d8d7cbac0d85df679ddba6bb1c8299a7188d1b52870865e637364f95
+          p1_embedded/exact-constant/MeasureGrid.lean          sha256 fbd70382f89e2f0d3581e406af95745df8fb16e2b7a49db46d5b65f946a0a8b3
+          p1_embedded/exact-constant/MatchingSample.lean       sha256 7b8c6392253ad986cb2547bc2a1091f2c4e4fdcaee3f796de3fb4390f9f93b4d
+          p1_embedded/exact-constant/ProjectedCylinder.lean    sha256 b3b7e1ae5f8c16e09543e67cd20405702ab57355ceb714238ddcaec6b3a9857c
+          p1_embedded/exact-constant/FromMatchings.lean        sha256 23f96cecc6526f3be864b88482c03866fa2416ca1e36bc738e86b168eebdc720
+          p1_embedded/exact-constant/AllSpans.lean             sha256 ccb9cb5fde404a2b7cc5151fc42d0142612bf6cc52c0379f6d5f759691f48496
+          p1_embedded/exact-constant/Variational.lean          sha256 e98414c596ec64d9ce6af9550a5c7aef0cfabe7fad962177f2fb708bea5fc130
+          p1_embedded/exact-constant/Bridge.lean               sha256 b3d762b502f069daf52c0366e3ac56a7f524b19b37a5542af8e00b2e92e67044
+          p1_embedded/exact-constant/RulerMinimum.lean         sha256 bc8d00b26bfe41212b6b64c0b9bcf2aaad97beaf785b7f1e115f463f1891be54
+          p1_embedded/SparseRulers/Basic.lean                  sha256 fe4c9a179951607c39d008fcc7be55803c699fdc68a42a2acfdcc305609ecc52
+          p1_embedded/SparseRulers/Cylinder.lean               sha256 7279da76577c65ea4098beb258f9c702504fa5cbf789e1934f16996176b07943
+          p1_embedded/SparseRulers/Fold.lean                   sha256 22ec99ee0cb5b43b7ec5419547586f9ddff135357f5c18bdb65dad5e70daddab
+          p1_embedded/SparseRulers/Repair.lean                 sha256 a9e15412b758369bd8a5b1a914deeed2ba5ccb4d8449e344cd89d4a7e0602a21
+          p1_embedded/SparseRulers/CarryDigits.lean            sha256 3bbae97ccb4cffca9673472fcaeb98c3a52e68ac63c40da17da7a7f94f963979
+          p1_embedded/SparseRulers/CyclicBasis.lean            sha256 3fe7eaa7c142f3b0aa2e1d8f18cc9a763e697e3c602b6d2b94a01cc0ea5b5f62
+          p1_embedded/lean-toolchain                           sha256 42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434
+          p1_embedded/lakefile.toml                            sha256 27a7ab2eddcc707d331ff862b256b0526165db9c63fcbd9a69efe191fe918e5e
+     derived: p1_page_images/p1_page-00{2..7}.png = pp. 2-7 of the P1 PDF rendered with pdftoppm (75 / 70 dpi),
+          used to read the displayed formulas directly (text extraction mis-scopes some radicals).
+
+[P2] L. Eriksson, 'Continuous Autocorrelation Reduction for Erdos Problem #170: Formally Verified Sparse
+     Rulers with 16|A|^2 <= 39N', AIRR ARR-2026-10K61V251K9NX9NG v1 (2026-11-30; 'Screened ... Not peer reviewed').
+     file airr_p2_v1.pdf           sha256 d4d77da3b1d5d2a9029cc4dc35c733c027098c34647fee56ff6fe7ec8fedd9c1
+          url https://airr.science/papers/ARR-2026-10K61V251K9NX9NG/ARR-2026-10K61V251K9NX9NG-v1.pdf
+          retrieved 2026-12-22T23:05:45Z (curl, HTTP 200)
+     file airr_p2_v1_page.html     sha256 3007af3f716e80db8a46ff5d95b2844b368b6063b084b265e624d36f0d8121c0
+          url https://airr.science/papers/ARR-2026-10K61V251K9NX9NG/versions/v1/
+          retrieved 2026-12-22T23:05:45Z (curl, HTTP 200)
+     derived: airr_p2_v1.txt (pdftotext -layout)  sha256 4131d77a932a1b1e009fa904b4e95cdd9a2843f486106abb0324ee42a723f9cc
+
+[R2] Repository https://github.com/lluiseriksson/erdos-170-autocorrelation (Lean 4.31.0 / Mathlib v4.31.0)
+     git clone (HTTPS) at 2026-12-22T23:11:37Z into eriksson_repo/repo ; HEAD = 5c0be5b9419ee06ef640023ea6cc2b61d3712e3d
+     (3 commits; HEAD message: 'Calibrate wording to end-to-end Lean 4.31.0 + Mathlib bound and cite ARR-2026-3Y19VD63TP8SHBP5')
+          AutocorrRulers/Main.lean                     sha256 fd056f2e9d1c1526d42fbe2823cefafacab7216fa247b992039c47a9bf017952
+          AutocorrRulers/Tower.lean                    sha256 30c1f6f702f6f24e2fb369d5348346c4deae43e1a4fb95735479415580e3136a
+          AutocorrRulers/Profile.lean                  sha256 75bfc1c006bcbcbd712e3e94c061133a3c9fb4433a09833d0f0b5dc8c257cc1a
+          AutocorrRulers/SplitStep.lean                sha256 8207df42e39f51d4fe44c1e959036d26630d393e1b9f041e342e0aff3d7ebcd9
+          AutocorrRulers/CarryFolding.lean             sha256 2c03ca263c6534a58db27acdaf20ea4fa2197625d256a76714b1f363bc86472d
+          AutocorrRulers/Patching.lean                 sha256 7ed1b3452c82b092db1361f8c2df0331bd0e2b8914fc51ad6100a34caede7492
+          AutocorrRulers/FoldingAndPatching.lean       sha256 b017b8babc53d6222663c0bd3ab15e94841779e3bb04ea0c96244760c1d5f4fe
+          AutocorrRulers/HyperplaneCover.lean          sha256 3a81e76d97a4c2de0ca9f2da4ae9b6d9898a31eba31b64a9cfc571f4541e4d5f
+          AutocorrRulers/RuzsaSplit.lean               sha256 08964ad2c8d69dd55dbc7a7869f67935c5c015f22961989991a50666db1c748d
+          AutocorrRulers/CertVerify.lean               sha256 ec3fa086f81a91d3cb8da704276c9f51d467dca2096dd1f14f31abaa55711f7d
+          CheckAxioms.lean                             sha256 644bd172b14d7514738876b085918618a308229194aa0aac1ce4d4c52b5a2678
+          .github/workflows/lean.yml                   sha256 3d59e90aeb3c6e2fa990fa1f6e129778a5c7dd89bdcd837119abccd5a5ee676c
+          README.md                                    sha256 4e725350a840b4049f4862a49b0e10467b8f6dc5c74a868cea130211ccf5c073
+          paper/main.pdf                               sha256 b43319a3ffa2c42190861b071663bdf03cd979b804da4f4d6265a98d82458248
+     Note: paper/main.pdf in the repo differs byte-wise from the AIRR v1 PDF (AIRR adds a stamp; not compared further).
+     NOT fetched: the GitHub Actions run status (the `gh` API returned HTTP 403 'GitHub access to this repository is
+     not enabled for this session'; not retried). The repository was only read; no Lean was built, no script run.
+
+[CG] S. Chen, E. Gu, 'An improved lower bound for the minimum-autocorrelation constant', arXiv:2610.18888v1 (8 Oct 2026)
+     Direct download https://arxiv.org/pdf/2610.18888 was BLOCKED by the egress proxy (HTTP 403 at 2026-12-22T23:20:26Z;
+     response kept as chen_gu/FETCH_BLOCKED_arxiv_pdf_response.txt; not retried).
+     Used instead: full text returned by the alphaXiv paper reader for arXiv id 2610.18888 (retrieved ~2026-12-22T23:26Z):
+          chen_gu/chen_gu_arxiv_2610.18888v1_fulltext_via_alphaxiv.txt  sha256 77ddb82b3543f1d96b29ea0e45cf8a54bf90c481eac2f0654f917b2b2a4fce91
+     This is machine-extracted text (formulas linearised), 12 pages incl. Appendix A; used for context only.
+
+NOT fetched / not consulted in the original: Erdos-Gal 1948, Leech 1956, Wichmann 1963, Redei-Renyi 1949, Kravitz 2021,
+Yang-Liao 2022 (Sci. Sin. Math. 52), Ruzsa 1993, Banakh-Gavrylkiv 2019. Statements about them in REPORT.md are 'cited'
+(as quoted by P1/P2/CG), except where I re-derived the needed fact myself (marked in the claim table).

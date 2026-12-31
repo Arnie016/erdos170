@@ -1,0 +1,63 @@
+Checking guard.py --audit-files
+  returned cleanly in 0.35s
+  matched 578 pinned files
+Checking verify.py --project --runs
+  returned cleanly in 0.63s
+Checking verify.py
+  returned cleanly in 1.63s
+Checking check_logic.py
+  returned cleanly in 2.61s
+PASS integrity, tiling, Fourier cuts, scalar and structural checks
+Checking enclose.py
+  returned cleanly in 50.70s
+Checking build.py
+  returned cleanly in 2.59s
+Apple clang version 21.0.0 (clang-2100.5.3.3)
+flags ['-std=c++17', '-O3', '-fPIC', '-fsanitize=signed-integer-overflow', '-fsanitize-trap=signed-integer-overflow', '-dynamiclib'] source sha256 bae9f9f21b67011a913afa4c1136c627ec51d53b05aa9715803dcab816ea0085
+binary sha256 6891659082bae6984cb3350c18264919b1c1250fbbc634af8dec5b87d1a9461c
+Checking literal_recheck.py
+  returned cleanly in 67.52s
+literal.cpp 6e05c8c2d7c511d426d5f39957937192de2992c4cd1f2ab1d5092ddb18347946 ['-std=c++17', '-O3', '-fPIC', '-fsanitize=signed-integer-overflow', '-fsanitize-trap=signed-integer-overflow', '-dynamiclib']
+PASS original literal 177 7496 rows 18342712 entries, folded bound 1407684917531628439568138992 bits 91
+PASS minimum transcript 177 2520 rows incl 1 exact equality, folded bits 90
+PASS minimum transcript frozen177 2520 rows incl 1 exact equality, folded bits 90
+PASS original literal 045 7134 rows 17456898 entries, folded bound 5370620692423918523490557640 bits 93
+PASS minimum transcript 045 2520 rows incl 1 exact equality, folded bits 90
+PASS original literal 072 14974 rows 36641378 entries, folded bound 28047381881914759167350194797 bits 95
+PASS minimum transcript 072 2520 rows incl 1 exact equality, folded bits 90
+PASS original literal wide072 16291 rows 39864077 entries, folded bound 27786354195723451350021593619 bits 95
+PASS minimum transcript wide072 2520 rows incl 1 exact equality, folded bits 89
+Checking independent.py
+  returned cleanly in 48.77s
+  PASS fresh-177 512 words, margin 15320 billionths
+  PASS fresh-045 32768 words, margin 10635 billionths
+  PASS fresh-072 67108864 words, margin 11753 billionths
+  PASS fresh-wide072 67108864 words, margin 794 billionths
+Checking independent.py --reference
+  returned cleanly in 46.13s
+  PASS recorded-177 512 words, margin 15320 billionths
+  PASS recorded-045 32768 words, margin 10635 billionths
+  PASS recorded-072 67108864 words, margin 11753 billionths
+  PASS recorded-wide072 67108864 words, margin 794 billionths
+Checking margins.py
+  returned cleanly in 24.81s
+witness 177 1817 1.9150612579745763e-05 [0, 274, 2446]
+PASS tight LP 177 requested 15320 e-9, min e-15 19150612579 19150612580 at 1817 equalities ['1817'] time 2.8
+witness 045 1789 1.32936591093921e-05 [0, 192, 2446]
+PASS tight LP 045 requested 10635 e-9, min e-15 13293659109 13293659110 at 1789 equalities ['1789'] time 3.77
+witness 072 0 1.4691713480636616e-05 [182, 241, 291]
+PASS tight LP 072 requested 11753 e-9, min e-15 14691713480 14691713481 at 0 equalities ['0'] time 5.77
+witness wide072 0 9.921538818768692e-07 [183, 268, 2446]
+PASS tight LP wide072 requested 794 e-9, min e-15 992153881 992153882 at 0 equalities ['0'] time 6.48
+witness frozen177 628 2.5390877472587143e-08 [94, 143]
+separate626 zero requested margin -2.565312464548905e-06
+solo2401 zero requested margin -6.150674486487013e-05
+balanced626 zero requested margin 1.2035079880740092e-05
+PASS tight LP frozen177 requested 18 e-9, min e-15 25390877 25390878 at 628 equalities ['628'] time 3.08
+Checking check_caps.py
+  returned cleanly in 49.02s
+PASS additional archived root-cap cross-check
+Checking guard.py --audit-files
+  returned cleanly in 0.91s
+  matched 578 pinned files
+PASS full offline replay in 295.92s

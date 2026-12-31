@@ -1,0 +1,6 @@
+R=2.43625 window20 recentred cap a=0.4422 Lemma3 ok rho=0.5397
+R=2.43628 window20 recentred cap a=0.4522 Lemma3 ok rho=0.5670
+R=2.43631 window20 recentred cap a=0.4624 Lemma3 FAIL
+R=2.43634 window20 recentred cap a=0.4727 Lemma3 FAIL
+R=2.43637 window20 recentred cap a=0.4831 Lemma3 FAIL
+R=2.43640 window20 recentred cap a=0.4936 Lemma3 FAIL

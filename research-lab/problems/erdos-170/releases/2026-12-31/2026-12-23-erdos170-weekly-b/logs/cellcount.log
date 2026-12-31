@@ -1,0 +1,18 @@
+rect 53 at R=2.4364: ranges h42 [0.1336,0.3111], h65 [0.0584,0.1615], h137 [0.0000,0.1508]
+slabs per extra moment: 10 -> non-empty (h42,h65) cells: 76 of 100 ; with h137 slabs too: 533 non-empty 3-D cells
+   .....#####
+   ...#######
+   ..########
+   .#########
+   ##########
+   #########.
+   #########.
+   ########..
+   ######....
+   #####.....
+slabs per extra moment: 5 -> non-empty (h42,h65) cells: 22 of 25 ; with h137 slabs too: 88 non-empty 3-D cells
+   .####
+   #####
+   #####
+   #####
+   ###..

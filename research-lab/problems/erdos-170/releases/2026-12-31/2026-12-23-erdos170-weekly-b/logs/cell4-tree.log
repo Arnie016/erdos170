@@ -1,0 +1,53 @@
+R=6091/2500 cell lo [468625000, 123500000, 213485947, 103072576] hi [484312500, 139187500, 231238831, 112119104]: 21 windows pass exact checks (38s)
+   1000                     float pool margin 4.764e-03
+LEAF 1000                     n= 4 exact integer slack   4751360 e-9 PASS (34s)
+   1010                     float pool margin 2.507e-02
+LEAF 1010                     n= 4 exact integer slack  24903680 e-9 PASS (18s)
+   1011                     float pool margin 2.313e-02
+LEAF 1011                     n= 4 exact integer slack  22937600 e-9 PASS (18s)
+   1100                     float pool margin 8.156e-03
+LEAF 1100                     n= 4 exact integer slack   8093696 e-9 PASS (33s)
+   1101                     float pool margin 7.821e-03
+LEAF 1101                     n= 4 exact integer slack   7798784 e-9 PASS (34s)
+   1110                     float pool margin 1.217e-02
+LEAF 1110                     n= 4 exact integer slack  12124160 e-9 PASS (37s)
+   10010                    float pool margin 4.630e-03
+LEAF 10010                    n= 5 exact integer slack   4603904 e-9 PASS (37s)
+   10011                    float pool margin 4.467e-03
+LEAF 10011                    n= 5 exact integer slack   4407296 e-9 PASS (38s)
+   11110                    float pool margin 1.273e-02
+LEAF 11110                    n= 5 exact integer slack  12517376 e-9 PASS (34s)
+   111110                   float pool margin 1.141e-02
+LEAF 111110                   n= 6 exact integer slack  11337728 e-9 PASS (34s)
+   1111110                  float pool margin 9.953e-03
+LEAF 1111110                  n= 7 exact integer slack   9863168 e-9 PASS (55s)
+   11111110                 float pool margin 8.734e-03
+LEAF 11111110                 n= 8 exact integer slack   8683520 e-9 PASS (37s)
+   111111110                float pool margin 7.661e-03
+LEAF 111111110                n= 9 exact integer slack   7602176 e-9 PASS (55s)
+   1111111110               float pool margin 6.683e-03
+LEAF 1111111110               n=10 exact integer slack   6619136 e-9 PASS (70s)
+   11111111110              float pool margin 5.913e-03
+LEAF 11111111110              n=11 exact integer slack   5832704 e-9 PASS (54s)
+   111111111110             float pool margin 5.312e-03
+LEAF 111111111110             n=12 exact integer slack   5242880 e-9 PASS (56s)
+   1111111111110            float pool margin 4.674e-03
+LEAF 1111111111110            n=13 exact integer slack   4653056 e-9 PASS (77s)
+   11111111111110           float pool margin 4.120e-03
+LEAF 11111111111110           n=14 exact integer slack   4063232 e-9 PASS (61s)
+   111111111111110          float pool margin 3.593e-03
+LEAF 111111111111110          n=15 exact integer slack   3522560 e-9 PASS (86s)
+   1111111111111110         float pool margin 3.132e-03
+LEAF 1111111111111110         n=16 exact integer slack   3080192 e-9 PASS (100s)
+   11111111111111110        float pool margin 2.740e-03
+LEAF 11111111111111110        n=17 exact integer slack   2637824 e-9 PASS (116s)
+   111111111111111110       float pool margin 2.356e-03
+LEAF 111111111111111110       n=18 exact integer slack   2293760 e-9 PASS (120s)
+   1111111111111111110      float pool margin 2.021e-03
+LEAF 1111111111111111110      n=19 exact integer slack   1974272 e-9 PASS (130s)
+   11111111111111111110     float pool margin 1.697e-03
+LEAF 11111111111111111110     n=20 exact integer slack   1630208 e-9 PASS (160s)
+   111111111111111111110    float pool margin 1.392e-03
+LEAF 111111111111111111110    n=21 exact integer slack   1286144 e-9 PASS (154s)
+LEAF 111111111111111111111    n=21 exact integer slack     37376 e-9 PASS (145s)
+SUMMARY: 26/26 leaves pass exactly; words covered 1048576 of 1048576; COMPLETE CELL CERTIFICATE (1832s)

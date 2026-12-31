@@ -1,0 +1,7 @@
+R=2.436400 rect 181, n=9, feats=allm
+  windows valid: 9 of 9 ; caps a: 0.0023 0.0054 0.0102 0.0173 0.0282 0.0451 0.0727 0.1293 0.3262
+  b2: 4.8e-06 2.2e-05 7.1e-05 1.9e-04 5.0e-04 1.3e-03 3.5e-03 1.3e-02 1.9e-01 (4s)
+  bootstrap (optimistic polygon) margin 4.7156e-06
+  round 0: marks 121, coarse margin 0.0000e+00, pool margin (exact norms) 0.0000e+00
+RESULT all-ones n=9: coarse 0.0000e+00 ; pool(1001 marks, exact norms) 0.0000e+00 ; |C|=0.0000 ; marks 121 (44s)
+  |c_j|: 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000

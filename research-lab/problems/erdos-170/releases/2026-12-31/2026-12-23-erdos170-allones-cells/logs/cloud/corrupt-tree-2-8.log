@@ -1,0 +1,9 @@
+cell-2-8.json WHOLE TREE OK
+2-8 untouched accepted as expected
+cell-2-8.json BAD
+2-8 one leaf removed rejected as expected
+cell-2-8.json BAD
+2-8 overlapping prefix added rejected as expected
+cell-2-8.json BAD
+2-8 slack of one leaf raised 50 times rejected as expected
+unexpected outcomes 0

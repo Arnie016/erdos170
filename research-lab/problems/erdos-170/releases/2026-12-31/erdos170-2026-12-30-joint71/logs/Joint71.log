@@ -1,0 +1,4 @@
+'Joint71.edge_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint71.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint71.circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint71.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

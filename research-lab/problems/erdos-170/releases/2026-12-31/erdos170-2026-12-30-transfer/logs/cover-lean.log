@@ -1,0 +1,4 @@
+Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+'Coverage.literal' does not depend on any axioms
+'Coverage.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coverage.prefixCover' depends on axioms: [propext]

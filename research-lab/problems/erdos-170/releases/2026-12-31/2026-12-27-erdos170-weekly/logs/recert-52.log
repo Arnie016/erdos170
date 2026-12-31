@@ -1,0 +1,27 @@
+R=6091/2500 rect 52 windows 20, failing windows (integer root check): [(19, "('rouche', 130357126427, 523353195, 5190")]
+  leaf 1110                         n= 4 stored mu0= 100000  integer slack at new R: 11062500
+  leaf 1101                         n= 4 stored mu0= 100000  integer slack at new R: 6062500
+  leaf 1100                         n= 4 stored mu0= 100000  integer slack at new R: 6500000
+  leaf 1011                         n= 4 stored mu0= 100000  integer slack at new R: 21250000
+  leaf 1010                         n= 4 stored mu0= 100000  integer slack at new R: 23625000
+  leaf 1000                         n= 4 stored mu0= 100000  integer slack at new R: 3015625
+  leaf 11110                        n= 5 stored mu0= 100000  integer slack at new R: 11625000
+  leaf 10011                        n= 5 stored mu0= 100000  integer slack at new R: 2984375
+  leaf 10010                        n= 5 stored mu0= 100000  integer slack at new R: 2953125
+  leaf 111110                       n= 6 stored mu0= 100000  integer slack at new R: 10187500
+  leaf 1111110                      n= 7 stored mu0= 100000  integer slack at new R: 8625000
+  leaf 11111110                     n= 8 stored mu0= 100000  integer slack at new R: 7187500
+  leaf 111111110                    n= 9 stored mu0= 100000  integer slack at new R: 6125000
+  leaf 1111111110                   n=10 stored mu0= 100000  integer slack at new R: 5187500
+  leaf 11111111110                  n=11 stored mu0= 100000  integer slack at new R: 3968750
+  leaf 111111111110                 n=12 stored mu0= 100000  integer slack at new R: 2859375
+  leaf 1111111111110                n=13 stored mu0= 100000  integer slack at new R: 1781250
+  leaf 11111111111110               n=14 stored mu0=  76362  integer slack at new R: 722656
+  leaf 111111111111110              n=15 stored mu0= 250000  integer slack at new R: 0
+  leaf 1111111111111110             n=16 stored mu0= 250000  integer slack at new R: 41750000
+  leaf 11111111111111110            n=17 stored mu0= 250000  integer slack at new R: 25250000
+  leaf 111111111111111110           n=18 stored mu0= 250000  integer slack at new R: 8250000
+  leaf 1111111111111111110          n=19 stored mu0= 250000  integer slack at new R: 0
+  leaf 11111111111111111111         n=20 stored mu0= 151228  integer slack at new R: None
+  leaf 11111111111111111110         n=20 stored mu0= 250000  integer slack at new R: None
+SUMMARY rect 52 leaves 25 pass 21 fail ['111111111111110', '1111111111111111110', '11111111111111111111', '11111111111111111110'] time 98s

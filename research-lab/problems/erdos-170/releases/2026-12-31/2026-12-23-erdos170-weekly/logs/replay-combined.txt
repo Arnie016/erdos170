@@ -1,0 +1,6 @@
+two shards (--part j 2), CPython 3.13, cloud workspace, 22 Dec 2026
+index coverage 0..181 exactly once: True
+SUM integer 182 3737 4684 1755389 2062005 6887537 3285660672 1531
+guide expects: SUM integer 182 3737 4684 1755389 2062005 6887537 3285660672 1531
+match: True
+both shards printed PASS shard integer j 2 182

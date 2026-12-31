@@ -1,0 +1,7 @@
+R=2.436400 rect53, n=16, feats=paper
+  extra moment 42: feasible range [0.13360,0.31113] -> slab [0.20461,0.24012]
+  extra moment 65: feasible range [0.06057,0.15542] -> slab [0.09851,0.11748]
+  windows valid: 16 of 16 ; caps a: 0.0050 0.0069 0.0062 0.0100 0.0141 0.0147 0.0187 0.0201 0.0227 0.0363 0.0702 0.1123 0.1520 0.1881 0.2176 0.2411
+  b2: 2.1e-05 4.2e-05 3.9e-05 1.0e-04 2.1e-04 2.3e-04 3.7e-04 4.3e-04 5.4e-04 1.4e-03 5.0e-03 1.1e-02 2.1e-02 3.3e-02 4.6e-02 6.0e-02 (10s)
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+RESULT no separator (614s)

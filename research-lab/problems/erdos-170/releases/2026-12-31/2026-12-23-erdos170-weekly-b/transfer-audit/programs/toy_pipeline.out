@@ -1,0 +1,11 @@
+Calibration of the exact bitset verifier on Wichmann rulers W(r, 2r+1):
+    r= 29 N=   10620 |A|=  178 complete=True |A|^2/N=2.9834
+    r= 91 N=  101016 |A|=  550 complete=True |A|^2/N=2.9946
+    r=289 N= 1007460 |A|= 1738 complete=True |A|^2/N=2.9983
+Cylinder in [6] x F_2^5: marks=24  mass s=1.7321 (|B|/sqrt(nq)=1.7321)  loss e=0.2344
+    row d=1 (the matched row): covered fraction 1.0000 of F_2^5
+Scalar seed after 5 folds: n'=6144 |S'|=768  s'=9.7980  e'=0.0257 ; all 4077 heights promised by the fold bookkeeping are measured (exact)
+Final ruler: period v=6162  N=37859327  |A|=87130  bad bands H=275  block l=1302
+    |A|/sqrt(N+1)=14.1606  (4.1) bound=15.0928   |A|^2/N=200.52   (measure mass^2 = 9)
+    exact bitset verification of all distances 1..N: complete=True  (134 s)
+TOY PIPELINE DONE

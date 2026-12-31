@@ -1,0 +1,4 @@
+0 rank leaf pass 2062 affine tests
+rejected remove ('rank separation', '1111111111111111', 0)
+rejected inflate ('rank separation', '1111111111111111', 0)
+rejected wrong_target 

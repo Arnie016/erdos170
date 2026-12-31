@@ -1,0 +1,4 @@
+  it  0 master 8.0290e-04  exact-price worst -2.0637e-03  added 94  rows 121 (18s)
+  it  1 master 5.2192e-04  exact-price worst -4.0794e-02  added 98  rows 215 (36s)
+  it  2 master 1.3225e-04  exact-price worst -5.4837e-03  added 94  rows 313 (54s)
+  it  3 master 7.2672e-05  exact-price worst -7.2847e-03  added 87  rows 407 (71s)

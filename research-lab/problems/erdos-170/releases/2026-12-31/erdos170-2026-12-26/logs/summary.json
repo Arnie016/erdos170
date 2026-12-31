@@ -1,0 +1,107 @@
+{
+  "count": {
+    "pass": 12,
+    "leaf": 35,
+    "window": 128,
+    "prior": 1,
+    "cut": 6
+  },
+  "n": 182,
+  "by_method": {
+    "rank": 1,
+    "base": 159,
+    "refit": 3,
+    "subdivision": 1,
+    "direct": 6,
+    "clipped": 8,
+    "strong_window": 3,
+    "clip_partial": 1
+  },
+  "checks": {
+    "window_count": 3737,
+    "windows_ok": 3554,
+    "leaf_count": 4684,
+    "passed": 3958,
+    "rejected": 370,
+    "blocked": 356,
+    "changed": 8
+  },
+  "baseline_allones": {
+    "rejected": 43,
+    "blocked": 139
+  },
+  "base_windows": 139,
+  "no_radius": 183,
+  "base_complete": 0,
+  "area": 0.28931044503690617,
+  "replays": [
+    0,
+    10,
+    13,
+    64,
+    67,
+    68,
+    69,
+    148,
+    152,
+    171,
+    173,
+    175
+  ],
+  "partial": [
+    0,
+    3,
+    47,
+    64,
+    67,
+    68,
+    69,
+    72,
+    107,
+    148,
+    151,
+    152,
+    167,
+    170,
+    171,
+    173,
+    174,
+    175,
+    176,
+    177
+  ],
+  "nearest": [
+    15,
+    45,
+    70,
+    71,
+    72,
+    74,
+    75,
+    177
+  ],
+  "from_end": {
+    "1": 139,
+    "2": 37,
+    "3": 7
+  },
+  "one_all_ones": [
+    15,
+    45,
+    70,
+    71,
+    72,
+    74,
+    75,
+    177
+  ],
+  "open_all_ones": 163,
+  "clipped_trials": 18,
+  "grouped_after_clipping": [
+    64,
+    67,
+    68,
+    171
+  ],
+  "cpu_seconds": 4679.02
+}

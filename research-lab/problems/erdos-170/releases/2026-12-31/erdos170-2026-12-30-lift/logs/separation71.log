@@ -1,0 +1,4 @@
+cell 11 center 35/167 coefficient cap 9.04210656480007 mass loss at most 0.01762429861611111
+cell 14 center 110/167 coefficient cap 4.632823893397157 mass loss at most 0.02769532639388889
+excess exceeds 1/1250000 actual lower 8.276447980206316e-07 L1 radius 1/200000000000
+PASS, conditional on the written extraction argument

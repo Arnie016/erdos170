@@ -1,0 +1,5 @@
+B boundary slack > 0.000618065222 root-center clearance > 0.001635371579
+B tight disk slack in units of 1e-32 548882885831092017656615718
+PASS B unique zeros in 27 nested pairs, each inside a 3e-5 radius about its new center
+node 0 minimum y-index 7238 after interpolation and norm > 0.003475238832
+PASS 18 equations impossible for B. Strict lower > 0.002676391601

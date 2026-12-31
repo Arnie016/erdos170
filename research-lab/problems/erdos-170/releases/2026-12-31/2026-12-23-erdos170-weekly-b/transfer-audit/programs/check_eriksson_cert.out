@@ -1,0 +1,4 @@
+top-level keys: ['B_int', 'L_int', 'Q', 'c2_den', 'c2_num', 'min_lhs', 'nu', 'total_mass', 'worst_ie', 'z0']
+nu=2000 Q=100000000 L_int=62665032 sum(B)=93457216 leading zero bins=320
+all 4000 inequalities C_+(b,b)(i,e) >= 1 hold exactly; minimum C_+ = 1.000001297832 at (i,e)=(1676,1)
+mass = 156122248/100000000 ; mass^2 = 380846192508961/156250000000000 = 2.4374156320573501 ; < 39/16: True

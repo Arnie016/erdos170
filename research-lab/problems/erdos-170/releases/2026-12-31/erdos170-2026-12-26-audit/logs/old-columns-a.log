@@ -1,0 +1,8 @@
+start recorded-177 native
+disks recorded-177 10 821 0.49
+companions recorded-177 15 1635 1.33
+PASS recorded-177 prefixes 16 joint 15320 least [98642077936, 820, 2446] planes 7496 seconds 4.83 3ecd15fcfb03a9dc6e6729b4b92563d50be788e33567acc1cd8a7294fb5b08d4
+start recorded-045 native
+disks recorded-045 16 1313 0.66
+companions recorded-045 20 3301 2.82
+PASS recorded-045 prefixes 21 joint 10635 least [99513249065, 1237, 2446] planes 7134 seconds 5.37 dfc43358023f6f00a12fca092b9187deed498d577cbb36d0344739c4a432fa87

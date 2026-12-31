@@ -1,0 +1,4 @@
+geometry [] count 0
+mass [172, 178] count 2
+positivity [63, 179, 181] count 3
+Integer replay passed: 5 separate exclusions

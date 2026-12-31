@@ -1,0 +1,27 @@
+Source delta checked, integer modules differ only in the R selector
+Local main.tex SHA-256 fa4a7cbc05fce5902d7032c33f921eb03dd07dc8be30de8d244d85a5703a3b65
+delta in [1984443316854646, 1984443316854647] / 10^18
+D in [28539509529683404, 28539509529683405] / 10^18
+Q 100000000000000000000000000000000000000 d 2853950952968340477122819290111903193
+Short spans, loss 12749/5597500 least fresh slack >= 28097433 / 1e9 at N 1
+Polynomial identities, endpoint reversal and denominator counts passed
+Smallest positive denominator lower bound, scaled by Q 404545519586226851851851851851830
+certificates 045.json 16 windows 21 prefixes Lipschitz <= 159543827 / 1e9 rho-a-eta >= 6762 / 1e9 shifted 8
+certificates 072.json 27 windows 32 prefixes Lipschitz <= 91631927 / 1e9 rho-a-eta >= 2076 / 1e9 shifted 27
+certificates 177.json 10 windows 16 prefixes Lipschitz <= 256354030 / 1e9 rho-a-eta >= 3132 / 1e9 shifted 10
+Wide 72 nonzero coefficients ['4.495', 181, 220]
+wide 072.json 27 windows 32 prefixes Lipschitz <= 95778234 / 1e9 rho-a-eta >= 3180 / 1e9 shifted 27
+partial 015.json 27 windows 32 prefixes Lipschitz <= 133432972 / 1e9 rho-a-eta >= 4528 / 1e9 shifted 25
+partial 070.json 27 windows 32 prefixes Lipschitz <= 121688989 / 1e9 rho-a-eta >= 4055 / 1e9 shifted 26
+partial 071.json 27 windows 32 prefixes Lipschitz <= 109455073 / 1e9 rho-a-eta >= 3575 / 1e9 shifted 27
+partial 074.json 27 windows 32 prefixes Lipschitz <= 204007116 / 1e9 rho-a-eta >= 4200 / 1e9 shifted 25
+partial 075.json 27 windows 32 prefixes Lipschitz <= 146539813 / 1e9 rho-a-eta >= 3869 / 1e9 shifted 25
+restricted 071.json 27 windows 32 prefixes Lipschitz <= 88307206 / 1e9 rho-a-eta >= 1662 / 1e9 shifted 23
+Scalar checks: 242 window uses in 10 trees and 242 distinct tuples
+Scalar checks also passed on available special final windows in 65, 145, 168
+Endpoint arithmetic 15 [100751556, 101254367] 321055000
+Endpoint arithmetic 70 [76609001, 77716822] 257770000
+Endpoint arithmetic 71 [57040223, 59380400, 82642158] 186008334
+Endpoint arithmetic 74 [87132424, 91112725] 284314167
+Endpoint arithmetic 75 [76662728, 77327012] 239315000
+PASS scoped scalar and structural checks only. No branch or root-cap positivity replay.

@@ -1,0 +1,5 @@
+B boundary slack > 0.000624065222 root-center clearance > 0.001635371579
+B tight disk slack in units of 1e-32 183015195428880979558996
+PASS B unique zeros in 27 nested pairs, each inside a 1e-8 radius about its new center
+Max outer radius in 1e-32 38756153100000000000000000000000 B atomic residual upper in 1e-32 26541706802690741803
+PASS diameter, center error, control-neighborhood allowance and 850 strict comparisons to rational cutoffs

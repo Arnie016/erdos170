@@ -1,0 +1,2 @@
+'C71.small_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C71.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+witness wide072 0 9.921538818768692e-07 [183, 268, 2446]
+PASS tight LP wide072 requested 794 e-9, min e-15 992153881 992153882 at 0 equalities ['0'] time 6.74

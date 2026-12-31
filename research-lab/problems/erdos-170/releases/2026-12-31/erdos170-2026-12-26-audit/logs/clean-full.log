@@ -1,0 +1,70 @@
+draft.zip 602 entries 17992214 bytes 29a6ee08b91fc2e85ffbd030eeda3f04209420a884dae19de3ddabe3909c415c
+Checking guard.py --audit-files
+  returned cleanly in 0.31s
+  matched 598 pinned files
+Checking verify.py --project --runs
+  returned cleanly in 0.89s
+Checking verify.py
+  returned cleanly in 1.92s
+Checking check_logic.py
+  returned cleanly in 2.99s
+Checking metrics.py
+  returned cleanly in 0.10s
+Checking witness.py
+  returned cleanly in 1.17s
+PASS integrity, tiling, Fourier cuts, scalar, structural and pivotal witness checks
+Checking enclose.py
+  returned cleanly in 49.62s
+Checking build.py
+  returned cleanly in 2.54s
+Apple clang version 21.0.0 (clang-2100.5.3.3)
+flags ['-std=c++17', '-O3', '-fPIC', '-fsanitize=signed-integer-overflow', '-fsanitize-trap=signed-integer-overflow', '-dynamiclib'] source sha256 bae9f9f21b67011a913afa4c1136c627ec51d53b05aa9715803dcab816ea0085
+binary sha256 f08e0de983989f1f7bc4ba8071de3a220f993a7dfa879b77c88e2b3852bf25a7
+Checking literal_recheck.py
+  returned cleanly in 58.01s
+literal.cpp 6e05c8c2d7c511d426d5f39957937192de2992c4cd1f2ab1d5092ddb18347946 ['-std=c++17', '-O3', '-fPIC', '-fsanitize=signed-integer-overflow', '-fsanitize-trap=signed-integer-overflow', '-dynamiclib']
+PASS original literal 177 7496 rows 18342712 entries, folded bound 1407684917531628439568138992 bits 91
+PASS minimum transcript 177 2520 rows incl 1 exact equality, folded bits 90
+PASS minimum transcript frozen177 2520 rows incl 1 exact equality, folded bits 90
+PASS original literal 045 7134 rows 17456898 entries, folded bound 5370620692423918523490557640 bits 93
+PASS minimum transcript 045 2520 rows incl 1 exact equality, folded bits 90
+PASS original literal 072 14974 rows 36641378 entries, folded bound 28047381881914759167350194797 bits 95
+PASS minimum transcript 072 2520 rows incl 1 exact equality, folded bits 90
+PASS original literal wide072 16291 rows 39864077 entries, folded bound 27786354195723451350021593619 bits 95
+PASS minimum transcript wide072 2520 rows incl 1 exact equality, folded bits 89
+Checking independent.py
+  returned cleanly in 40.64s
+  PASS fresh-177 512 words, margin 15320 billionths
+  PASS fresh-045 32768 words, margin 10635 billionths
+  PASS fresh-072 67108864 words, margin 11753 billionths
+  PASS fresh-wide072 67108864 words, margin 794 billionths
+Checking independent.py --reference
+  returned cleanly in 46.33s
+  PASS recorded-177 512 words, margin 15320 billionths
+  PASS recorded-045 32768 words, margin 10635 billionths
+  PASS recorded-072 67108864 words, margin 11753 billionths
+  PASS recorded-wide072 67108864 words, margin 794 billionths
+Checking margins.py
+  returned cleanly in 32.16s
+witness 177 1817 1.9150612579745763e-05 [0, 274, 2446]
+PASS tight LP 177 requested 15320 e-9, min e-15 19150612579 19150612580 at 1817 equalities ['1817'] time 3.82
+witness 045 1789 1.32936591093921e-05 [0, 192, 2446]
+PASS tight LP 045 requested 10635 e-9, min e-15 13293659109 13293659110 at 1789 equalities ['1789'] time 4.94
+witness 072 0 1.4691713480636616e-05 [182, 241, 291]
+PASS tight LP 072 requested 11753 e-9, min e-15 14691713480 14691713481 at 0 equalities ['0'] time 7.64
+witness wide072 0 9.921538818768692e-07 [183, 268, 2446]
+PASS tight LP wide072 requested 794 e-9, min e-15 992153881 992153882 at 0 equalities ['0'] time 8.31
+witness frozen177 628 2.5390877472587143e-08 [94, 143]
+separate626 zero requested margin -2.565312464548905e-06
+solo2401 zero requested margin -6.150674486487013e-05
+balanced626 zero requested margin 1.2035079880740092e-05
+PASS tight LP frozen177 requested 18 e-9, min e-15 25390877 25390878 at 628 equalities ['628'] time 3.25
+Checking check_caps.py
+  returned cleanly in 57.68s
+PASS additional archived root-cap cross-check
+Checking guard.py --audit-files
+  returned cleanly in 0.76s
+  matched 598 pinned files
+PASS full offline replay in 295.39s
+PASS isolated watcher controls for modified, missing and substituted files
+{"time_utc":"2026-12-26T20:54:49+00:00","status":"PASS","scope":"originals and audit files","files":598,"problems":[]}

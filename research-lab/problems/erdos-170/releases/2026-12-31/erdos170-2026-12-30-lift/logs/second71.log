@@ -1,0 +1,5 @@
+lower 82675782 82705580 negative 0 cells [] direct restrictions 0 min numerator None
+upper 185904534 185819720 negative 0 cells [] direct restrictions 0 min numerator None
+lower 82675782 82706361 negative 13 cells [8, 14, 17] direct restrictions 1632 min numerator (4765430532402168300012120062062652087673196762485927800738845174189506273280000, 8, 10, 2)
+upper 185904534 185819248 negative 14 cells [2, 12, 17] direct restrictions 1632 min numerator (3866100542512327013650285956031039709368612050812991122411514445408873621978112, 12, 6, 11)
+PASS integer replay using archived control module

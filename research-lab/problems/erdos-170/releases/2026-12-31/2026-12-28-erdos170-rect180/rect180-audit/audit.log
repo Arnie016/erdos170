@@ -1,0 +1,23 @@
+parent roots 9 PASS
+all 256 words covered exactly once
+parent leaf 1000 4218750 PASS
+parent leaf 10010 3906250 PASS
+parent leaf 10011 3187500 PASS
+parent leaf 1010 24500000 PASS
+parent leaf 1011 22500000 PASS
+parent leaf 1100 7062500 PASS
+parent leaf 1101 6750000 PASS
+parent leaf 1110 10750000 PASS
+parent leaf 11110 10625000 PASS
+parent leaf 111110 8500000 PASS
+parent leaf 1111110 5625000 PASS
+parent leaf 11111110 2906250 PASS
+parent leaf 111111110 1703125 PASS
+exact closed cell geometry PASS [876500000, 939250000, 1002000000] [751000000, 813750000, 876500000]
+nested rho roots 9 PASS 0 0
+child leaf 0 0 96191 PASS
+nested rho roots 9 PASS 0 1
+child leaf 0 1 24291 PASS
+child leaf 1 0 154296 PASS
+child leaf 1 1 135741 PASS
+RECT180 17 leaves PASS; all roots and nested rho verified

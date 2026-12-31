@@ -1,0 +1,10 @@
+literal.cpp 6e05c8c2d7c511d426d5f39957937192de2992c4cd1f2ab1d5092ddb18347946 ['-std=c++17', '-O3', '-fPIC', '-fsanitize=signed-integer-overflow', '-fsanitize-trap=signed-integer-overflow', '-dynamiclib']
+PASS original literal 177 7496 rows 18342712 entries, folded bound 1407684917531628439568138992 bits 91
+PASS minimum transcript 177 2520 rows incl 1 exact equality, folded bits 90
+PASS minimum transcript frozen177 2520 rows incl 1 exact equality, folded bits 90
+PASS original literal 045 7134 rows 17456898 entries, folded bound 5370620692423918523490557640 bits 93
+PASS minimum transcript 045 2520 rows incl 1 exact equality, folded bits 90
+PASS original literal 072 14974 rows 36641378 entries, folded bound 28047381881914759167350194797 bits 95
+PASS minimum transcript 072 2520 rows incl 1 exact equality, folded bits 90
+PASS original literal wide072 16291 rows 39864077 entries, folded bound 27786354195723451350021593619 bits 95
+PASS minimum transcript wide072 2520 rows incl 1 exact equality, folded bits 89

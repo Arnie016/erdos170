@@ -1,0 +1,4 @@
+PASS: two literal complete rulers; translation and duplicate rejected
+Mean unordered lag counts (2, 2, 2, 2, 3, 1, 1, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 1)
+Mean cyclic counts (20, 15, 14, 15) gap 6
+Lean theorem residue_four_fixture_impossible excludes any integer residue populations producing c0=20 and c2=14

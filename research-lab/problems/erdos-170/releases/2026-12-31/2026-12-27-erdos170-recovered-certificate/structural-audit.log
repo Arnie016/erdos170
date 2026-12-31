@@ -1,0 +1,5 @@
+Manifest entries: 535 9 ; grid cells 100 empty 25 whole 72 split 3
+Split exact endpoints: [((5, 4), -106895, 115710379), ((6, 3), -107875, 103552914), ((6, 4), -107793, 113745658)]
+Trees 78 other leaves 1946 min slack all leaves 2430 extra PASS files {'cell-9-3-h137-70000000-82368000.json'}
+STRUCTURAL PASS only; positivity not checked.
+Independent exact column inequalities PASS: columns 2447 3 outer ranges, 25 exclusions, 75 conditional h137 ranges; reuses Bernstein control generator, not independent enclosures.

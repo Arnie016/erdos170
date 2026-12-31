@@ -1,0 +1,4 @@
+R=2.43640 omega3=137 slab 2 (xi3 in [0.0830,0.0980]): all 21 windows pass Lemma 3; deep caps [np.float64(0.135), np.float64(0.125), np.float64(0.11), np.float64(0.091)]
+  iter  0 master tau=1.0000e+00  true worst=0.0000e+00  added 484 rows=2162
+  iter  1 master tau=2.7862e-04  true worst=-2.7039e-03  added 315 rows=2646
+  iter  2 master tau=4.7917e-05  true worst=-7.5783e-03  added 307 rows=2961

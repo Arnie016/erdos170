@@ -1,0 +1,41 @@
+windows 27 root failures []
+  leaf 1000                         slack(1e-9) 3093750 PASS
+  leaf 1010                         slack(1e-9) 23750000 PASS
+  leaf 1011                         slack(1e-9) 21375000 PASS
+  leaf 1100                         slack(1e-9) 6687500 PASS
+  leaf 1101                         slack(1e-9) 6250000 PASS
+  leaf 1110                         slack(1e-9) 11187500 PASS
+  leaf 10010                        slack(1e-9) 3078125 PASS
+  leaf 10011                        slack(1e-9) 3187500 PASS
+  leaf 11110                        slack(1e-9) 11750000 PASS
+  leaf 111110                       slack(1e-9) 10437500 PASS
+  leaf 1111110                      slack(1e-9) 9000000 PASS
+  leaf 11111110                     slack(1e-9) 7812500 PASS
+  leaf 111111110                    slack(1e-9) 6812500 PASS
+  leaf 1111111110                   slack(1e-9) 6031250 PASS
+  leaf 11111111110                  slack(1e-9) 5125000 PASS
+  leaf 111111111110                 slack(1e-9) 4312500 PASS
+  leaf 1111111111110                slack(1e-9) 3562500 PASS
+  leaf 11111111111110               slack(1e-9) 2906250 PASS
+  leaf 111111111111110              slack(1e-9) 2531250 PASS
+  leaf 1111111111111110             slack(1e-9) 2312500 PASS
+  leaf 11111111111111110            slack(1e-9) 2125000 PASS
+  leaf 111111111111111110           slack(1e-9) 1906250 PASS
+  leaf 1111111111111111110          slack(1e-9) 1734375 PASS
+  leaf 11111111111111111110         slack(1e-9) 1218750 PASS
+  leaf 111111111111111111110        slack(1e-9) 851562 PASS
+  leaf 1111111111111111111110       slack(1e-9) 503906 PASS
+  leaf 11111111111111111111110      slack(1e-9) 4843750 PASS
+  leaf 111111111111111111111110     slack(1e-9) 34500000 PASS
+  leaf 1111111111111111111111110    slack(1e-9) 960937 PASS
+  leaf 11111111111111111111111110   slack(1e-9) 58000000 PASS
+  leaf 111111111111111111111111110  slack(1e-9) 63000000 PASS
+  leaf 111111111111111111111111111  slack(1e-9) 21361 PASS
+leaves 32 prefix-free True all start with 1 True Kraft sum 1/2
+ALL LEAVES PASS min slack (1e-9): 21361
+  control all-ones leaf at 4x its slack                  REJECTED
+  control all-ones leaf, first coefficient negated       REJECTED
+  control all-ones leaf, all coefficients zeroed         REJECTED
+  control published (stored) all-ones separator          REJECTED
+  control tree with all-ones leaf removed (Kraft)        REJECTED
+controls rejected 5/5

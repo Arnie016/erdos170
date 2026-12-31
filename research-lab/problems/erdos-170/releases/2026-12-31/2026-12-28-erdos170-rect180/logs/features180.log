@@ -1,0 +1,4 @@
+features [0, 1, 4, 7]
+  iter  0 master tau=6.0014e-04  true worst=-4.0898e-02  added 109 rows=1577
+  iter  1 master tau=1.0407e-04  true worst=-2.9871e-03  added 91 rows=1686
+  iter  2 master tau=8.5520e-05  true worst=-3.5022e-03  added 105 rows=1777

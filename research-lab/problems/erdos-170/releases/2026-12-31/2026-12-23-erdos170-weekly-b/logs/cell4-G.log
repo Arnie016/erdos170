@@ -1,0 +1,11 @@
+R=2.436400 rect53, n=21, feats=paper
+  extra moment 42: feasible range [0.13360,0.31113] -> slab [0.18686,0.20461]
+  extra moment 65: feasible range [0.07262,0.15919] -> slab [0.11157,0.12023]
+  windows valid: 21 of 21 ; caps a: 0.0037 0.0051 0.0046 0.0071 0.0092 0.0087 0.0126 0.0143 0.0157 0.0251 0.0563 0.1000 0.1393 0.1710 0.1928 0.2104 0.2268 0.2501 0.2806 0.3229 0.3775
+  b2: 1.1e-05 2.2e-05 2.2e-05 5.1e-05 8.6e-05 7.8e-05 1.6e-04 2.1e-04 2.6e-04 6.6e-04 3.1e-03 8.3e-03 1.6e-02 2.5e-02 3.3e-02 4.1e-02 5.0e-02 6.4e-02 8.8e-02 1.3e-01 2.3e-01 (12s)
+  bootstrap (optimistic polygon) margin 2.1867e-04
+  round 0: marks 121, coarse margin 2.1663e-04, pool margin (exact norms) 1.4187e-04
+  round 1: marks 125, coarse margin 2.1549e-04, pool margin (exact norms) 2.0004e-04
+  round 2: marks 126, coarse margin 2.1526e-04, pool margin (exact norms) 2.1058e-04
+RESULT all-ones n=21: coarse 2.1526e-04 ; pool(1001 marks, exact norms) 2.1058e-04 ; |C|=0.0331 ; marks 126 (641s)
+  |c_j|: 0.076 0.102 0.117 0.122 0.119 0.108 0.093 0.075 0.057 0.040 0.026 0.015 0.007 0.003 0.002 0.002 0.001 0.001 0.001 0.000 0.000

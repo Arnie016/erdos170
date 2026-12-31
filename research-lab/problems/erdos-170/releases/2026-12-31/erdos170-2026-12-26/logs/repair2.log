@@ -1,0 +1,10 @@
+rect 15 windows 27 of 27 features paper
+word 111111111111111111111111111 Y 0.505200877
+  master LP: simplex gave HighsModelStatus.kTimeLimit, next method
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+20:29:49 111111111111111111111111111 no_candidate None
+rect 45 windows 16 of 16 features paper
+word 1111111111111111 Y 0.779702557
+  master LP: simplex gave HighsModelStatus.kTimeLimit, next method
+  bootstrap (optimistic polygon) margin 0.000e+00 -> no separator on the coarse grid
+20:30:35 1111111111111111 no_candidate None

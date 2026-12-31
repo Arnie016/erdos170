@@ -1,0 +1,52 @@
+PASS ancillary SHA-256 manifest, 182 canonical records
+integer, lag columns including slack, mark controls, ranges / 10^9 2447 2520 [(-6206, 1000000019), (-38025, 1000000019)]
+PASS 1..500 at R=2.43625, loss 3811/1791200 safe ceiling 9/4000, minimal spare mass and span 25705923/250000000 500
+PASS 501 onward smoothing constants only
+PASS closed vertical slabs and complete square
+PASS area, sign trees, scalar motion arithmetic and counts Counter({(): 4536, (0, 6, 14): 80, (0,): 68}) 3285660672 3241 (1531, 53, '111111111111110')
+PASS rational estimates on delta, square root and interval width
+REJECT duplicate duplicate key
+REJECT float ('only exact integers are allowed', '243625000.0')
+REJECT old threshold mass
+REJECT Boolean for k slack
+REJECT zero motion radius window limits
+REJECT zero pivot window limits
+REJECT one word lost trailing sign gap
+REJECT wrong orientation bit string
+REJECT zero tangent tangent or margin
+REJECT no margin tangent or margin
+REJECT foreign predictor correction
+REJECT overlapping prefixes ('sign gap or overlap', 67108864, 75497472)
+REJECT packed overflow ('majorant',)
+PASS 16 signed dot products times 2447 decoded slots, including slack at last position
+REJECT invalid slack cap ('slack cap', 99)
+REJECT principal log leaves disk ('principal log bound',)
+REJECT no room for motion ('rouche', 10847898000, 4759892, 4759891, 15222)
+REJECT understated real strip ('strip', 10847898000, 1)
+REJECT understated predictor cap ('beta', 10847898000, 1)
+REJECT understated derivative cap ('gamma', 10847898000, 1)
+REJECT zero separator ('separation', '1', 0)
+PASS all deliberately damaged local inputs rejected 20
+REJECT one billionth crack by area ('hole in square', 1008015999992156250)
+REJECT one billionth crack by slabs ('gap', 468624999, 468625000, 60750000)
+REJECT compensating overlap by area ('overlap', 182, [452937500, 60750000], [452937501, 68593750], [452937500, 60750000], [468624999, 68593750])
+REJECT compensating overlap by slabs ('gap', 468624999, 468625000, 60750000)
+REJECT omitted case ('gap', 452937500, 468625000, 60750000)
+PASS including closed-square mutations 25
+h 25 (486805062, 486805063) inside 374500000 500000000
+h 57 (432748264, 432748265) inside 374500000 437250000
+target 243610000 paired mass / 1e9 (158933882, 158933883) predictor norm / 1e9 (22069851, 22069852) old cap 43658152
+PASS even spectrum > 1/2000 via 1024 cells and tails
+target 243625000 paired mass / 1e9 (173086975, 173086976) predictor norm / 1e9 (51491376, 51491377) old cap 43658152
+PASS even spectrum > 1/2000 via 1024 cells and tails
+PASS stored calibration fails at 1949/800 even on the positive-spectrum law. No factor asserted.
+degree 14 pieces 10 lag cells 16 interior samples per cell 30
+mass 2.49124783565901649484026050273117100391824495 floor 2.546936671337126301552852084103
+smallest Bernstein bound minus floor 9.99999687633085986254259301333643775123282566E-18
+squared cost using floor 2.43677663780209184550308161170707049785772649
+PASS supported upper comparison, squared cost < 2.436776637802093
+PASS short checks only. Run python3.11 -IBS anc/verify.py for the full lower certificate.
+
+real	0m18.611s
+user	0m18.543s
+sys	0m0.040s

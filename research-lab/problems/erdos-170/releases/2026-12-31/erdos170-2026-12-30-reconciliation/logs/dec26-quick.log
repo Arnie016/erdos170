@@ -1,0 +1,18 @@
+Checking guard.py --audit-files
+  returned cleanly in 3.41s
+  matched 606 pinned files
+Checking verify.py --project --runs
+  returned cleanly in 6.99s
+Checking verify.py
+  returned cleanly in 11.76s
+Checking check_logic.py
+  returned cleanly in 19.11s
+Checking metrics.py
+  returned cleanly in 0.47s
+Checking witness.py
+  returned cleanly in 5.05s
+PASS integrity, tiling, Fourier cuts, scalar, structural and pivotal witness checks
+Checking guard.py --audit-files
+  returned cleanly in 2.92s
+  matched 606 pinned files
+PASS quick offline replay in 50.13s

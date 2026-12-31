@@ -1,0 +1,8 @@
+C boundary slack > 0.000429182077 root-center clearance > 0.001125319752
+C tight disk slack in units of 1e-32 265628074315159383983295
+PASS C unique zeros in 27 nested pairs, each inside a 2e-8 radius about its new center
+minimal basis weight after perturbation > 0.000140929477
+contraction cap in units of 1e-32 12213340572690102893952015895 max row correction 935061972318503405966740149
+PASS positive auxiliary measure for the first 16 zeros and the prescribed mean at s=0.095
+node 0 minimum y-index 7236 after interpolation and norm > 0.005300240435
+PASS 17 equations impossible for C. Strict lower > 0.005299748322

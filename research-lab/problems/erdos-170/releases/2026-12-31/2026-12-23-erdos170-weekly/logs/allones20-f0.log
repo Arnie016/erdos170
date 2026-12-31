@@ -1,0 +1,5 @@
+  iter  0 master tau=1.0000e+00  true worst=0.0000e+00  added 363 rows=1106
+  iter  1 master tau=1.2606e-04  true worst=-4.1781e-03  added 240 rows=1469
+  iter  2 master tau=-0.0000e+00  true worst=0.0000e+00  added 0 rows=1709
+float coarse 0.000e+00 fine 0.000e+00 (11s)
+RESULT R=2.4364 rect53 leaf 11111111111111111111 feats [0]: INTEGER slack skipped (11s)

@@ -1,0 +1,12 @@
+R=6091/2500 rect 125 windows 21, failing windows (integer root check): [(20, '()')]
+SUMMARY rect 125 leaves 26 pass 21 fail ['111111111111111110', '1111111111111111110', '11111111111111111110', '111111111111111111111', '111111111111111111110'] time 110s
+R=6091/2500 rect 0 windows 16, failing windows (integer root check): []
+SUMMARY rect 0 leaves 21 pass 19 fail ['1111111111111111', '1111111111111110'] time 51s
+R=6091/2500 rect 40 windows 24, failing windows (integer root check): [(22, '()'), (23, "('rouche', 155492068517, 550625193, 5265")]
+SUMMARY rect 40 leaves 29 pass 24 fail ['11111111111111111110', '111111111111111111110', '11111111111111111111110', '111111111111111111111111', '111111111111111111111110'] time 169s
+R=6091/2500 rect 90 windows 22, failing windows (integer root check): [(21, '()')]
+SUMMARY rect 90 leaves 27 pass 23 fail ['11111111111111111110', '111111111111111111110', '1111111111111111111111', '1111111111111111111110'] time 158s
+R=6091/2500 rect 140 windows 16, failing windows (integer root check): [(15, '()')]
+SUMMARY rect 140 leaves 22 pass 19 fail ['111111111111110', '1111111111111111', '1111111111111110'] time 92s
+R=6091/2500 rect 181 windows 9, failing windows (integer root check): [(8, '()')]
+SUMMARY rect 181 leaves 14 pass 12 fail ['111111111', '111111110'] time 25s

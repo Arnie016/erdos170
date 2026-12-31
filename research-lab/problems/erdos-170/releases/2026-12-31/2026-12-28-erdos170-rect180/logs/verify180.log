@@ -1,0 +1,17 @@
+9 windows PASS; 14 tree prefixes cover exactly [256,512)
+1000 PASS margin 4218750 new False
+1010 PASS margin 24500000 new False
+1011 PASS margin 22500000 new False
+1100 PASS margin 7062500 new False
+1101 PASS margin 6750000 new False
+1110 PASS margin 10750000 new False
+10010 PASS margin 3906250 new False
+10011 PASS margin 3187500 new False
+11110 PASS margin 10625000 new False
+111110 PASS margin 8500000 new False
+1111110 PASS margin 5625000 new False
+11111110 PASS margin 2906250 new False
+111111110 PASS margin 1703125 new True
+111111111 FAIL
+111111110 three corruption tests rejected
+13/14 leaves PASS

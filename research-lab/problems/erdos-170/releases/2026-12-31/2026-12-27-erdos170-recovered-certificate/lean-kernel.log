@@ -1,0 +1,3 @@
+'Erdos170.residue_four_identity' depends on axioms: [propext, Quot.sound]
+'Erdos170.residue_four_odd' depends on axioms: [propext]
+'Erdos170.residue_four_fixture_impossible' depends on axioms: [propext, Quot.sound]

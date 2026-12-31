@@ -1,0 +1,8 @@
+file SHA256 6b306a958003e399eb33fd11f933c1a1d476145b262b5e15ff76d4dd41f87257 worker and modulus 53 182
+integer, lag columns including slack, mark controls, ranges / 10^9 2447 2520 [(-6206, 1000000019), (-38025, 1000000019)]
+PASS 1..500 at R=2.43625, loss 3811/1791200 safe ceiling 9/4000, minimal spare mass and span 25705923/250000000 500
+PASS 501 onward smoothing constants only
+PASS closed vertical slabs and complete square
+CASE 53 cd37bc9c8ced17a58163f3c11620ec3658a6c58a749dd78805d15b5ec81ebba9 21 26 10084 11807 41841 1531 38.701
+SUM integer 1 21 26 10084 11807 41841 1048576 1531
+PASS shard integer 53 182 182

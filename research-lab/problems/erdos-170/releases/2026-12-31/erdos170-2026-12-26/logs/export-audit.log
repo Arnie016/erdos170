@@ -1,0 +1,6 @@
+PASS. HTML, JSON and CSV match for all 182 rectangles.
+Disjoint results {'pass': 12, 'leaf': 35, 'window': 128, 'prior': 1, 'cut': 6}
+New integer tree replays 12 prefixes 260 methods {'base': 243, 'refit': 12, 'rank': 5}
+Words summed within their respective rectangles 201437696
+Grouped controls checked individually 30832200
+Closest remaining rectangles [15, 45, 70, 71, 72, 74, 75, 177]

@@ -1,0 +1,2 @@
+R=6091/2500 rect 140 windows 16, failing windows (integer root check): [(15, '()')]
+SUMMARY rect 140 leaves 22 pass 19 fail ['111111111111110', '1111111111111111', '1111111111111110'] time 92s

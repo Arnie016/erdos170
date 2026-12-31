@@ -1,0 +1,4 @@
+R = 6091/2500 | cell (units 1e-9): lo [468625000, 123500000, 213485947, 139258688] hi [484312500, 139187500, 231238831, 148305216] | moments: 25, 57, ['42', '65'] | lag columns 2447
+slack cap E[2-k 1*]>0 with k=4: PASS
+all 20 windows pass the exact Lemma-3 and cap checks (56s; 1641 sign queries, 1582 LP proposals)
+LEAF 11111111111111111111 (n=20): exact integer slack = 287744 e-9  -> PASS  (249s total; 32907 queries, 5006 LPs)

@@ -1,0 +1,8 @@
+  21 windows pass exactly, 0 retries, 10s
+  master LP: simplex gave HighsModelStatus.kTimeLimit, next method
+  bootstrap (optimistic polygon) margin 2.1792e-04
+  round 0: marks 121, coarse margin 2.1518e-04, pool margin (exact norms) 1.4344e-04
+  round 1: marks 126, coarse margin 2.1346e-04, pool margin (exact norms) 1.9898e-04
+  round 2: marks 128, coarse margin 2.1319e-04, pool margin (exact norms) 2.0727e-04
+  float margin 2.0727e-04 coarse 2.1319e-04 90s
+DONE 6-0 PASS certified slack 196905 96s

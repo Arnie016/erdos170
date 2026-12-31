@@ -1,0 +1,5 @@
+# Resource checkpoint · 30 December 2026 UTC
+
+The run began at 17:27:21 with macOS reporting warning level 2. I limited local work to project-specific inspection, small snapshots and evidence files. The numerical search and exact replays ran serially in memory in the session interpreter. No third-party service was used. When the system returned to level 1 a single guarded, 512 MB capped, single-worker Lean check of Case71.lean finished successfully. The printed declarations are in logs/lean.log. At 17:44:14 pressure was back at 2 and no local computation remained running. The next local checks are deferred until recovery. At this checkpoint available disk was over 103 GB and the 15 GB reserve was preserved. See RUN.md for the final state.
+
+Completed at this point were the two exact prefix comparisons, the 27-point counterexample to disk membership alone, the uniform analytic necessary test, the comparison under perturbation, the independent Bernstein run and the conditional Lean deduction. No complete candidate has been certified or excluded across all of case 71.

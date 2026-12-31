@@ -1,0 +1,9 @@
+witness frozen177 628 2.5390877472587143e-08 [94, 143]
+separate626 zero requested margin -2.565312464548905e-06
+solo2401 zero requested margin -6.150674486487013e-05
+balanced626 zero requested margin 1.2035079880740092e-05
+PASS tight LP frozen177 requested 18 e-9, min e-15 25390877 25390878 at 628 equalities ['628'] time 4.78
+witness 177 1817 1.9150612579745763e-05 [0, 274, 2446]
+PASS tight LP 177 requested 15320 e-9, min e-15 19150612579 19150612580 at 1817 equalities ['1817'] time 4.11
+witness 045 1789 1.32936591093921e-05 [0, 192, 2446]
+PASS tight LP 045 requested 10635 e-9, min e-15 13293659109 13293659110 at 1789 equalities ['1789'] time 4.51

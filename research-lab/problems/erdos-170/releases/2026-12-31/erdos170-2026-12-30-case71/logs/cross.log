@@ -1,0 +1,3 @@
+node 0 minimum y-index 15000 after interpolation and norm > 0.049875171336
+27-mode variation factor in units 1e-32 3515645713450094027914478159286446
+PASS every admissible all-ones 27-root candidate with star <=.186 has at least one |G(zB)| > .00036, gap > 0.005929599917

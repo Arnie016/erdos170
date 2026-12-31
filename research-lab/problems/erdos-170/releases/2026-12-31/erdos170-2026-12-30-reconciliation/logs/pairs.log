@@ -1,0 +1,4 @@
+N 11 first (0, 1, 2, 6, 8, 11) second (0, 1, 6, 7, 9, 11) reflected second (0, 2, 4, 5, 10, 11) positive differences (2, 2, 1, 1, 2, 2, 1, 1, 1, 1, 1)
+consecutive gap pair (1, 1) counts 1 0
+consecutive gap pair (1, 1) counts 1 0
+Physical counterexample to recovering every triple from pair counts. No bound on asymptotic costs follows.

@@ -1,0 +1,3 @@
+cuts 50 frequencies 17 initial cells 25600 leaves 25795 depth 5
+smallest strict surplus, zero-based cut 83019624540669/100000000000000000000000 19
+PASS archived thresholds; no assertion about tightened thresholds

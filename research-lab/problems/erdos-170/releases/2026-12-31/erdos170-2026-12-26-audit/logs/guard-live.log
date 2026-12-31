@@ -1,0 +1,3 @@
+First poll on isolated copies {"time_utc": "2026-12-26T20:52:04+00:00", "status": "PASS", "scope": "originals", "files": 523, "problems": []}
+Expected rejection of one-byte change {"time_utc": "2026-12-26T20:52:05+00:00", "status": "FAIL", "scope": "originals", "files": 523, "problems": [["project/joint/certificates/177.json", "modified", "a25f315012023029033f93e222706900de51c44ad5f9e6bb33fd24f7332d4ffe"]]}
+PASS live poll caught changed 177 margin in temporary copy, all originals still match
